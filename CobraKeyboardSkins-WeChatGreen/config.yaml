@@ -1,0 +1,46 @@
+alphabetic:
+  iPhone:
+    landscape: "alphabetic_land"
+    portrait: "alphabetic_port"
+author: "meow"
+emojis_classic:
+  iPhone:
+    landscape: "emojis_classic_land"
+    portrait: "emojis_classic_port"
+name: "微信绿键盘"
+numeric_26:
+  iPhone:
+    landscape: "numeric_26_land"
+    portrait: "numeric_26_port"
+numeric_classic:
+  iPhone:
+    landscape: "numeric_classic_land"
+    portrait: "numeric_classic_port"
+panel_app:
+  iPhone:
+    landscape: "panel_app_land"
+    portrait: "panel_app_port"
+panel_calc:
+  iPhone:
+    landscape: "panel_calc_land"
+    portrait: "panel_calc_port"
+panel_menu:
+  iPhone:
+    landscape: "panel_menu_land"
+    portrait: "panel_menu_port"
+panel_skin:
+  iPhone:
+    landscape: "panel_skin_land"
+    portrait: "panel_skin_port"
+pinyin:
+  iPhone:
+    landscape: "pinyin_land"
+    portrait: "pinyin_port"
+symbolic_26:
+  iPhone:
+    landscape: "symbolic_26_land"
+    portrait: "symbolic_26_port"
+symbolic_classic:
+  iPhone:
+    landscape: "symbolic_classic_land"
+    portrait: "symbolic_classic_port"

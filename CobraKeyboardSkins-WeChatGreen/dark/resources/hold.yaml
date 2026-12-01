@@ -1,0 +1,11 @@
+IMG1:
+  rect:
+    x: 0
+    y: 0
+    width: 109
+    height: 134
+  insets:
+    top: 30
+    bottom: 30
+    left: 30
+    right: 30

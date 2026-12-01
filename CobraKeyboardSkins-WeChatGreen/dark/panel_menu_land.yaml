@@ -1,0 +1,728 @@
+dismissKeyboardButton:
+  action: "settings"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "dismissKeyboardButtonForegroundStyle"
+  size:
+    width: "1/15"
+dismissKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "slider.horizontal.3"
+floatKeyboardAlpha: 1
+floatKeyboardLockedState: false
+floatTargetScale:
+  x: 1
+  "y": 1
+floatingButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 16
+  highlightColor: "ffffff19"
+  insets:
+    bottom: 10
+    left: 10
+    right: 10
+    top: 10
+  normalColor: "3a4f4f"
+floatingButtonIconStyle1:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "keyboard"
+floatingButtonIconStyle10:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "wand.and.stars"
+floatingButtonIconStyle11:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "r.square.on.square"
+floatingButtonIconStyle12:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "waveform"
+floatingButtonIconStyle13:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "terminal"
+floatingButtonIconStyle14:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "list.bullet.rectangle"
+floatingButtonIconStyle15:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "switch.2"
+floatingButtonIconStyle16:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "square.and.pencil"
+floatingButtonIconStyle17:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "keyboard.onehanded.left"
+floatingButtonIconStyle18:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "keyboard.onehanded.right"
+floatingButtonIconStyle19:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "plus.forwardslash.minus"
+floatingButtonIconStyle2:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "link"
+floatingButtonIconStyle20:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  highlightSystemImageName: "pawprint.fill"
+  normalColor: "feffff"
+  systemImageName: "pawprint"
+floatingButtonIconStyle21:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "arrow.triangle.2.circlepath.icloud"
+floatingButtonIconStyle22:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "wifi"
+floatingButtonIconStyle23:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "arrow.triangle.2.circlepath"
+floatingButtonIconStyle24:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "slider.horizontal.2.arrow.trianglehead.counterclockwise"
+floatingButtonIconStyle3:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  highlightSystemImageName: "cube.fill"
+  normalColor: "feffff"
+  systemImageName: "cube"
+floatingButtonIconStyle4:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "speedometer"
+floatingButtonIconStyle5:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "clipboard"
+floatingButtonIconStyle6:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "function"
+floatingButtonIconStyle7:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "textformat"
+floatingButtonIconStyle8:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "menubar.dock.rectangle"
+floatingButtonIconStyle9:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "tshirt"
+floatingButtonLabelStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "键盘设置"
+floatingButtonLabelStyle10:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "皮肤编辑"
+floatingButtonLabelStyle11:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Rime页面"
+floatingButtonLabelStyle12:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "触感反馈"
+floatingButtonLabelStyle13:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "命令面板"
+floatingButtonLabelStyle14:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "方案切换"
+floatingButtonLabelStyle15:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "SWitcher"
+floatingButtonLabelStyle16:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "开启内嵌"
+floatingButtonLabelStyle17:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "左手模式"
+floatingButtonLabelStyle18:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "右手模式"
+floatingButtonLabelStyle19:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "内置符号"
+floatingButtonLabelStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "app跳转"
+floatingButtonLabelStyle20:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "内置表情"
+floatingButtonLabelStyle21:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "备份"
+floatingButtonLabelStyle22:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "WiFi传输"
+floatingButtonLabelStyle23:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Rime同步"
+floatingButtonLabelStyle24:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Rime部署"
+floatingButtonLabelStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "常用语"
+floatingButtonLabelStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "键盘性能"
+floatingButtonLabelStyle5:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "剪贴板"
+floatingButtonLabelStyle6:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "脚本"
+floatingButtonLabelStyle7:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "字体管理"
+floatingButtonLabelStyle8:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "键盘菜单"
+floatingButtonLabelStyle9:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "皮肤切换"
+floatingButtonStyle1:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle1"
+    - "floatingButtonLabelStyle1"
+floatingButtonStyle10:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle10"
+    - "floatingButtonLabelStyle10"
+floatingButtonStyle11:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle11"
+    - "floatingButtonLabelStyle11"
+floatingButtonStyle12:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle12"
+    - "floatingButtonLabelStyle12"
+floatingButtonStyle13:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle13"
+    - "floatingButtonLabelStyle13"
+floatingButtonStyle14:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle14"
+    - "floatingButtonLabelStyle14"
+floatingButtonStyle15:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle15"
+    - "floatingButtonLabelStyle15"
+floatingButtonStyle16:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle16"
+    - "floatingButtonLabelStyle16"
+floatingButtonStyle17:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle17"
+    - "floatingButtonLabelStyle17"
+floatingButtonStyle18:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle18"
+    - "floatingButtonLabelStyle18"
+floatingButtonStyle19:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle19"
+    - "floatingButtonLabelStyle19"
+floatingButtonStyle2:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle2"
+    - "floatingButtonLabelStyle2"
+floatingButtonStyle20:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle20"
+    - "floatingButtonLabelStyle20"
+floatingButtonStyle21:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle21"
+    - "floatingButtonLabelStyle21"
+floatingButtonStyle22:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle22"
+    - "floatingButtonLabelStyle22"
+floatingButtonStyle23:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle23"
+    - "floatingButtonLabelStyle23"
+floatingButtonStyle24:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle24"
+    - "floatingButtonLabelStyle24"
+floatingButtonStyle3:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle3"
+    - "floatingButtonLabelStyle3"
+floatingButtonStyle4:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle4"
+    - "floatingButtonLabelStyle4"
+floatingButtonStyle5:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle5"
+    - "floatingButtonLabelStyle5"
+floatingButtonStyle6:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle6"
+    - "floatingButtonLabelStyle6"
+floatingButtonStyle7:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle7"
+    - "floatingButtonLabelStyle7"
+floatingButtonStyle8:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle8"
+    - "floatingButtonLabelStyle8"
+floatingButtonStyle9:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle9"
+    - "floatingButtonLabelStyle9"
+horizontalSymbolsCollectionRow1:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource1"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 7
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow2:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource2"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 7
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource1:
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/keyboardSettings"
+    label: "1"
+    styleName: "floatingButtonStyle1"
+  - action:
+      floatKeyboardType: "panel_app"
+    label: "2"
+    styleName: "floatingButtonStyle2"
+  - action:
+      shortcutCommand: "#showPhraseView"
+    label: "3"
+    styleName: "floatingButtonStyle3"
+  - action:
+      shortcutCommand: "#keyboardPerformance"
+    label: "4"
+    styleName: "floatingButtonStyle4"
+  - action:
+      shortcutCommand: "#showPasteboardView"
+    label: "5"
+    styleName: "floatingButtonStyle5"
+  - action:
+      shortcutCommand: "#toggleScriptView"
+    label: "6"
+    styleName: "floatingButtonStyle6"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/fonts"
+    label: "7"
+    styleName: "floatingButtonStyle7"
+  - action:
+      shortcutCommand: "#keyboardMenu"
+    label: "8"
+    styleName: "floatingButtonStyle8"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/keyboardSkins"
+    label: "9"
+    styleName: "floatingButtonStyle9"
+  - action:
+      floatKeyboardType: "panel_skin"
+    label: "10"
+    styleName: "floatingButtonStyle10"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/rime"
+    label: "11"
+    styleName: "floatingButtonStyle11"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/feedback"
+    label: "12"
+    styleName: "floatingButtonStyle12"
+horizontalSymbolsDataSource2:
+  - action:
+      shortcutCommand: "#toggleCommandView"
+    label: "13"
+    styleName: "floatingButtonStyle13"
+  - action:
+      shortcutCommand: "#方案切换"
+    label: "14"
+    styleName: "floatingButtonStyle14"
+  - action:
+      shortcutCommand: "#RimeSwitcher"
+    label: "15"
+    styleName: "floatingButtonStyle15"
+  - action:
+      shortcutCommand: "#toggleEmbeddedInputMode"
+    label: "16"
+    styleName: "floatingButtonStyle16"
+  - action:
+      shortcutCommand: "#左手模式"
+    label: "17"
+    styleName: "floatingButtonStyle17"
+  - action:
+      shortcutCommand: "#右手模式"
+    label: "18"
+    styleName: "floatingButtonStyle18"
+  - action:
+      keyboardType: "symbolic"
+    label: "19"
+    styleName: "floatingButtonStyle19"
+  - action:
+      keyboardType: "emojis"
+    label: "20"
+    styleName: "floatingButtonStyle20"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/backup"
+    label: "21"
+    styleName: "floatingButtonStyle21"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/wifi"
+    label: "22"
+    styleName: "floatingButtonStyle22"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/rime?action=sync"
+    label: "23"
+    styleName: "floatingButtonStyle23"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/rime?action=deploy"
+    label: "24"
+    styleName: "floatingButtonStyle24"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "1b2c2d"
+keyboardHeight: "46.15vh"
+keyboardLayout:
+  - HStack:
+      subviews:
+        - Cell: "horizontalSymbolsCollectionRow1"
+  - HStack:
+      subviews:
+        - Cell: "horizontalSymbolsCollectionRow2"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+  insets:
+    bottom: 10
+    left: 10
+    right: 10
+    top: 10
+preeditHeight: "2.31vh"
+primaryButton:
+  action: "returnLastKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "primaryButtonForegroundStyle"
+  size:
+    width: "1/15"
+primaryButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "chevron.up"
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87
+toolbarBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "1b2c2d"
+toolbarButtonForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+toolbarButtonRealBackgroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 45
+  highlightColor: "d1d1d165"
+  normalColor: "ffffff33"
+  systemImageName: "circlebadge.fill"
+toolbarButtonStyle3:
+  action: "returnLastKeyboard"
+toolbarHeight: "10.26vh"
+toolbarLayout:
+  - HStack:
+      subviews:
+        - Cell: "primaryButton"
+        - Cell: "toolbarButtonStyle3"
+        - Cell: "dismissKeyboardButton"
+toolbarStyle:
+  backgroundStyle: "toolbarBackgroundStyle"

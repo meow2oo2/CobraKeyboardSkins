@@ -1,0 +1,831 @@
+floatKeyboardAlpha: 0.1
+floatKeyboardLockedState: false
+floatTargetScale:
+  x: 0.45
+  "y": 0.8
+floatingButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 9
+  highlightColor: "ffffff19"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "3a4f4f"
+floatingButtonIconStyle1:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "message"
+floatingButtonIconStyle10:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "bird"
+floatingButtonIconStyle11:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "yensign.circle"
+floatingButtonIconStyle12:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "cart"
+floatingButtonIconStyle13:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "box.truck"
+floatingButtonIconStyle14:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "bag"
+floatingButtonIconStyle15:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "fork.knife"
+floatingButtonIconStyle16:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "repeat"
+floatingButtonIconStyle17:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "tag"
+floatingButtonIconStyle18:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "basket"
+floatingButtonIconStyle19:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "storefront"
+floatingButtonIconStyle2:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "bubble.left.and.bubble.right"
+floatingButtonIconStyle20:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "cart.badge.plus"
+floatingButtonIconStyle21:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "map"
+floatingButtonIconStyle22:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "server.rack"
+floatingButtonIconStyle23:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "music.note"
+floatingButtonIconStyle24:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "book"
+floatingButtonIconStyle25:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "arrow.2.squarepath"
+floatingButtonIconStyle26:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "creditcard"
+floatingButtonIconStyle27:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "wave.3.up.circle"
+floatingButtonIconStyle28:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "swift"
+floatingButtonIconStyle29:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "chevron.left.forwardslash.chevron.right"
+floatingButtonIconStyle3:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "quote.bubble"
+floatingButtonIconStyle30:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "balloon"
+floatingButtonIconStyle4:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "play.rectangle"
+floatingButtonIconStyle5:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "music.note.tv"
+floatingButtonIconStyle6:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "paperplane"
+floatingButtonIconStyle7:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "f.square"
+floatingButtonIconStyle8:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "play.square"
+floatingButtonIconStyle9:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.42
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "camera"
+floatingButtonLabelStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "微信"
+floatingButtonLabelStyle10:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Twitter"
+floatingButtonLabelStyle11:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "支付宝"
+floatingButtonLabelStyle12:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "拼多多"
+floatingButtonLabelStyle13:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "京东"
+floatingButtonLabelStyle14:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "淘宝"
+floatingButtonLabelStyle15:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "美团"
+floatingButtonLabelStyle16:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "转转"
+floatingButtonLabelStyle17:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "得物"
+floatingButtonLabelStyle18:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "盒马"
+floatingButtonLabelStyle19:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "山姆"
+floatingButtonLabelStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "QQ"
+floatingButtonLabelStyle20:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "朴朴"
+floatingButtonLabelStyle21:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "高德"
+floatingButtonLabelStyle22:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Github"
+floatingButtonLabelStyle23:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "酷狗"
+floatingButtonLabelStyle24:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "小红书"
+floatingButtonLabelStyle25:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "闲鱼"
+floatingButtonLabelStyle26:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "云闪付"
+floatingButtonLabelStyle27:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Spotify"
+floatingButtonLabelStyle28:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "AppRaven"
+floatingButtonLabelStyle29:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Scripting"
+floatingButtonLabelStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "微博"
+floatingButtonLabelStyle30:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 6
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Shadowrochet"
+floatingButtonLabelStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "bilibili"
+floatingButtonLabelStyle5:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "抖音"
+floatingButtonLabelStyle6:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Telegram"
+floatingButtonLabelStyle7:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Facebook"
+floatingButtonLabelStyle8:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "YouTube"
+floatingButtonLabelStyle9:
+  buttonStyleType: "text"
+  center:
+    "y": 0.78
+  fontSize: 9
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "Instagram"
+floatingButtonStyle1:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle1"
+    - "floatingButtonLabelStyle1"
+floatingButtonStyle10:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle10"
+    - "floatingButtonLabelStyle10"
+floatingButtonStyle11:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle11"
+    - "floatingButtonLabelStyle11"
+floatingButtonStyle12:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle12"
+    - "floatingButtonLabelStyle12"
+floatingButtonStyle13:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle13"
+    - "floatingButtonLabelStyle13"
+floatingButtonStyle14:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle14"
+    - "floatingButtonLabelStyle14"
+floatingButtonStyle15:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle15"
+    - "floatingButtonLabelStyle15"
+floatingButtonStyle16:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle16"
+    - "floatingButtonLabelStyle16"
+floatingButtonStyle17:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle17"
+    - "floatingButtonLabelStyle17"
+floatingButtonStyle18:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle18"
+    - "floatingButtonLabelStyle18"
+floatingButtonStyle19:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle19"
+    - "floatingButtonLabelStyle19"
+floatingButtonStyle2:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle2"
+    - "floatingButtonLabelStyle2"
+floatingButtonStyle20:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle20"
+    - "floatingButtonLabelStyle20"
+floatingButtonStyle21:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle21"
+    - "floatingButtonLabelStyle21"
+floatingButtonStyle22:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle22"
+    - "floatingButtonLabelStyle22"
+floatingButtonStyle23:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle23"
+    - "floatingButtonLabelStyle23"
+floatingButtonStyle24:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle24"
+    - "floatingButtonLabelStyle24"
+floatingButtonStyle25:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle25"
+    - "floatingButtonLabelStyle25"
+floatingButtonStyle26:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle26"
+    - "floatingButtonLabelStyle26"
+floatingButtonStyle27:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle27"
+    - "floatingButtonLabelStyle27"
+floatingButtonStyle28:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle28"
+    - "floatingButtonLabelStyle28"
+floatingButtonStyle29:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle29"
+    - "floatingButtonLabelStyle29"
+floatingButtonStyle3:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle3"
+    - "floatingButtonLabelStyle3"
+floatingButtonStyle30:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle30"
+    - "floatingButtonLabelStyle30"
+floatingButtonStyle4:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle4"
+    - "floatingButtonLabelStyle4"
+floatingButtonStyle5:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle5"
+    - "floatingButtonLabelStyle5"
+floatingButtonStyle6:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle6"
+    - "floatingButtonLabelStyle6"
+floatingButtonStyle7:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle7"
+    - "floatingButtonLabelStyle7"
+floatingButtonStyle8:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle8"
+    - "floatingButtonLabelStyle8"
+floatingButtonStyle9:
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle9"
+    - "floatingButtonLabelStyle9"
+horizontalSymbolsCollectionRow1:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource1"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow2:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource2"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow3:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource3"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource1:
+  - action:
+      openURL: "weixin://"
+    label: "1"
+    styleName: "floatingButtonStyle1"
+  - action:
+      openURL: "mqq://"
+    label: "2"
+    styleName: "floatingButtonStyle2"
+  - action:
+      openURL: "sinaweibo://"
+    label: "3"
+    styleName: "floatingButtonStyle3"
+  - action:
+      openURL: "bilibili://"
+    label: "4"
+    styleName: "floatingButtonStyle4"
+  - action:
+      openURL: "snssdk1128://"
+    label: "5"
+    styleName: "floatingButtonStyle5"
+  - action:
+      openURL: "tg://"
+    label: "6"
+    styleName: "floatingButtonStyle6"
+  - action:
+      openURL: "fb://"
+    label: "7"
+    styleName: "floatingButtonStyle7"
+  - action:
+      openURL: "youtube://"
+    label: "8"
+    styleName: "floatingButtonStyle8"
+  - action:
+      openURL: "instagram://"
+    label: "9"
+    styleName: "floatingButtonStyle9"
+  - action:
+      openURL: "twitter://"
+    label: "10"
+    styleName: "floatingButtonStyle10"
+horizontalSymbolsDataSource2:
+  - action:
+      openURL: "alipay://"
+    label: "11"
+    styleName: "floatingButtonStyle11"
+  - action:
+      openURL: "pinduoduo://"
+    label: "12"
+    styleName: "floatingButtonStyle12"
+  - action:
+      openURL: "openapp.jdmobile://"
+    label: "13"
+    styleName: "floatingButtonStyle13"
+  - action:
+      openURL: "taobao://"
+    label: "14"
+    styleName: "floatingButtonStyle14"
+  - action:
+      openURL: "imeituan://"
+    label: "15"
+    styleName: "floatingButtonStyle15"
+  - action:
+      openURL: "zhuanzhuan://"
+    label: "16"
+    styleName: "floatingButtonStyle16"
+  - action:
+      openURL: "dewuapp://"
+    label: "17"
+    styleName: "floatingButtonStyle17"
+  - action:
+      openURL: "wdkhema://"
+    label: "18"
+    styleName: "floatingButtonStyle18"
+  - action:
+      openURL: "samsclub://"
+    label: "19"
+    styleName: "floatingButtonStyle19"
+  - action:
+      openURL: "pupumall://"
+    label: "20"
+    styleName: "floatingButtonStyle20"
+horizontalSymbolsDataSource3:
+  - action:
+      openURL: "iosamap://"
+    label: "21"
+    styleName: "floatingButtonStyle21"
+  - action:
+      openURL: "github://"
+    label: "22"
+    styleName: "floatingButtonStyle22"
+  - action:
+      openURL: "kugou://"
+    label: "23"
+    styleName: "floatingButtonStyle23"
+  - action:
+      openURL: "xhsdiscover://"
+    label: "24"
+    styleName: "floatingButtonStyle24"
+  - action:
+      openURL: "fleamarket://"
+    label: "25"
+    styleName: "floatingButtonStyle25"
+  - action:
+      openURL: "upwallet://"
+    label: "26"
+    styleName: "floatingButtonStyle26"
+  - action:
+      openURL: "spotify://"
+    label: "27"
+    styleName: "floatingButtonStyle27"
+  - action:
+      openURL: "appraven://"
+    label: "28"
+    styleName: "floatingButtonStyle28"
+  - action:
+      openURL: "scripting://"
+    label: "29"
+    styleName: "floatingButtonStyle29"
+  - action:
+      openURL: "shadowrocket://"
+    label: "30"
+    styleName: "floatingButtonStyle30"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 16
+  normalColor: "1b2c2d"
+keyboardLayout:
+  - HStack:
+      subviews:
+        - Cell: "horizontalSymbolsCollectionRow1"
+  - HStack:
+      subviews:
+        - Cell: "horizontalSymbolsCollectionRow2"
+  - HStack:
+      subviews:
+        - Cell: "horizontalSymbolsCollectionRow3"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+  insets:
+    bottom: 5
+    left: 5
+    right: 5
+    top: 5
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87

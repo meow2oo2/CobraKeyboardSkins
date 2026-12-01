@@ -1,0 +1,1082 @@
+alphabeticButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "ffffff19"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "d1d1d165"
+  normalLowerEdgeColor: "00000080"
+backButton:
+  action: "returnPrimaryKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "backButtonBackgroundStyle"
+  foregroundStyle:
+    - "backButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+backButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "23C891"
+  normalLowerEdgeColor: "00000080"
+backButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "arrow.left"
+backspaceButton:
+  action: "backspace"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "backspaceButtonForegroundStyle"
+  repeatAction: "backspace"
+  size:
+    height:
+      percentage: 0.25
+  swipeDownAction:
+    shortcut: "#undo"
+  swipeUpAction:
+    shortcutCommand: "#deleteText"
+backspaceButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  highlightSystemImageName: "delete.left.fill"
+  normalColor: "feffff"
+  systemImageName: "delete.left"
+blueButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "23C891"
+  normalLowerEdgeColor: "00000080"
+blueButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "$returnKeyType"
+c2eToggleStyleNotification_cn:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "cnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: false
+c2eToggleStyleNotification_en:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "enStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: true
+candidateContextMenu:
+  - action:
+      sendKeys: "Control+Shift+dollar"
+    name: "s2t"
+candidateStateButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "candidateStateButtonForegroundStyle"
+  size:
+    width: 45
+candidateStateButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "fefefe01"
+candidateStateButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "chevron.down"
+candidateStateButtonSeparatorForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: -0.01
+    "y": 0.56
+  fontSize: 33
+  fontWeight: "ultraLight"
+  highlightColor: "fefefe66"
+  normalColor: "fefefe66"
+  systemImageName: "poweron"
+cnStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "中"
+dismissKeyboardButton:
+  action: "dismissKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "dismissKeyboardButtonForegroundStyle"
+  size:
+    width: "1/8"
+dismissKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "chevron.down"
+eightButton:
+  action:
+    symbol: "8"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "eightButtonForegroundStyle"
+  size:
+    width: "1/3"
+eightButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "8"
+enStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "英"
+enterButton:
+  action: "enter"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonBackgroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonForegroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonForegroundStyle"
+  notification: "enterPreeditStateStyleNotification"
+  size:
+    height:
+      percentage: 0.25
+  swipeUpAction:
+    shortcutCommand: "#换行"
+enterPreeditStateStyleNotification:
+  backgroundStyle: "blueButtonBackgroundStyle"
+  foregroundStyle: "blueButtonForegroundStyle"
+  notificationType: "preeditChanged"
+fiveButton:
+  action:
+    symbol: "5"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "fiveButtonForegroundStyle"
+  size:
+    width: "1/3"
+fiveButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "5"
+fourButton:
+  action:
+    symbol: "4"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "fourButtonForegroundStyle"
+  size:
+    width: "1/3"
+fourButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "4"
+fun_RButton:
+  action:
+    keyboardType: "emojis"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "fun_RButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+fun_RButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  highlightSystemImageName: "smiley.fill"
+  normalColor: "feffff"
+  systemImageName: "smiley"
+horizontalCandidateCellStyle:
+  commentColor: "cfcfcf"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "d1d1d165"
+  indexColor: "5c5c5c"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 1
+    left: 0
+    right: 0
+    top: 2
+  preferredBackgroundColor: "d1d1d165"
+  preferredCommentColor: "dfdfdf"
+  preferredIndexColor: "dfdfdfff"
+  preferredTextColor: "00E582ff"
+  textColor: "dfdfdf"
+  textFontSize: 20
+  textFontWeight: "regular"
+horizontalCandidatesCollection:
+  candidateStyle: "horizontalCandidateCellStyle"
+  insets:
+    bottom: 0
+    left: 2
+    right: 2
+    top: 6
+  interCellSpacing: 6
+  maxColumns: 8
+  size:
+    width: "available"
+  type: "horizontalCandidates"
+horizontalCandidatesLayout:
+  - HStack:
+      subviews:
+        - Cell: "horizontalCandidatesCollection"
+        - Cell: "candidateStateButton"
+horizontalCandidatesStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+horizontalPlaceholderButton:
+  action: "none"
+  size:
+    width: "1/8"
+horizontalSymbolsCollection:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource:
+  - action:
+      floatKeyboardType: "panel_app"
+    label: "3"
+    styleName: "toolbarButtonStyle3"
+  - action:
+      shortcutCommand: "#showPhraseView"
+    label: "4"
+    styleName: "toolbarButtonStyle4"
+  - action:
+      shortcutCommand: "#showPasteboardView"
+    label: "5"
+    styleName: "toolbarButtonStyle5"
+  - action:
+      shortcutCommand: "#toggleScriptView"
+    label: "6"
+    styleName: "toolbarButtonStyle6"
+  - action:
+      keyboardType: "emojis"
+    label: "7"
+    styleName: "toolbarButtonStyle7"
+  - action:
+      keyboardType: "symbolic"
+    label: "8"
+    styleName: "toolbarButtonStyle8"
+  - action:
+      rimeOption: "prediction"
+    label: "9"
+    styleName: "toolbarButtonStyle9"
+  - action:
+      shortcutCommand: "#右手模式"
+    label: "10"
+    styleName: "toolbarButtonStyle10"
+  - action:
+      shortcutCommand: "#左手模式"
+    label: "11"
+    styleName: "toolbarButtonStyle11"
+  - action:
+      shortcutCommand: "#keyboardPerformance"
+    label: "12"
+    styleName: "toolbarButtonStyle12"
+  - action:
+      shortcutCommand: "#toggleCommandView"
+    label: "13"
+    styleName: "toolbarButtonStyle13"
+  - action:
+      shortcutCommand: "#RimeSwitcher"
+    label: "14"
+    styleName: "toolbarButtonStyle14"
+  - action:
+      shortcutCommand: "#简繁切换"
+    label: "15"
+    styleName: "toolbarButtonStyle15"
+  - action:
+      shortcutCommand: "#中英切换"
+    label: "16"
+    styleName: "toolbarButtonStyle16"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+keyboardHeight: "25.59vh"
+keyboardLayout:
+  - VStack:
+      style: "narrowVStackStyle"
+      subviews:
+        - Cell: "t9SymButton"
+        - Cell: "backButton"
+  - VStack:
+      subviews:
+        - HStack:
+            subviews:
+              - Cell: "oneButton"
+              - Cell: "twoButton"
+              - Cell: "threeButton"
+        - HStack:
+            subviews:
+              - Cell: "fourButton"
+              - Cell: "fiveButton"
+              - Cell: "sixButton"
+        - HStack:
+            subviews:
+              - Cell: "sevenButton"
+              - Cell: "eightButton"
+              - Cell: "nineButton"
+        - HStack:
+            subviews:
+              - Cell: "ottButton"
+              - Cell: "zeroButton"
+              - Cell: "toggle_RButton"
+  - VStack:
+      style: "narrowVStackStyle"
+      subviews:
+        - Cell: "backspaceButton"
+        - Cell: "spaceButton"
+        - Cell: "fun_RButton"
+        - Cell: "enterButton"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+narrowVStackStyle:
+  size:
+    width:
+      percentage: 0.18
+nineButton:
+  action:
+    symbol: "9"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "nineButtonForegroundStyle"
+  size:
+    width: "1/3"
+nineButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "9"
+oneButton:
+  action:
+    symbol: "1"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "oneButtonForegroundStyle"
+  size:
+    width: "1/3"
+oneButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "1"
+ottButton:
+  action:
+    keyboardType: "symbolic_26"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "ottButtonForegroundStyle"
+    - "ottButtonUpForegroundStyle"
+    - "ottButtonDownForegroundStyle"
+  size:
+    width: "1/3"
+  swipeDownAction:
+    keyboardType: "emojis"
+  swipeUpAction:
+    keyboardType: "symbolic"
+ottButtonDownForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.5
+    "y": 0.82
+  fontSize: 8
+  highlightColor: "ffffff"
+  normalColor: "feffff01"
+ottButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "符号"
+ottButtonUpForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.78
+    "y": 0.3
+  fontSize: 11
+  highlightColor: "ffffff"
+  normalColor: "feffff01"
+predOffStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pencil.slash"
+predOnStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pencil.line"
+predictCloseButton:
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "predictCloseButtonForegroundStyle"
+predictCloseButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "xmark"
+predictionToggleStyleNotification_off:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOffStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: false
+predictionToggleStyleNotification_on:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: true
+preeditBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+preeditForegroundStyle:
+  buttonStyleType: "text"
+  fontSize: 13
+  normalColor: "feffff"
+preeditHeight: "1.78vh"
+preeditStyle:
+  backgroundStyle: "preeditBackgroundStyle"
+  foregroundStyle: "preeditForegroundStyle"
+  insets:
+    left: 6
+primaryButton:
+  action:
+    floatKeyboardType: "panel_menu"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "primaryButtonForegroundStyle"
+  size:
+    width: "1/8"
+primaryButtonForegroundStyle:
+  buttonStyleType: "fileImage"
+  center:
+    "y": 0.48
+  highlightImage:
+    file: "logo"
+    image: "IMG1"
+  insets:
+    bottom: 3
+    left: 5
+    right: 5
+    top: 3
+  normalImage:
+    file: "logo"
+    image: "IMG1"
+returnPrimaryKeyboardButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "returnPrimaryKeyboardButtonForegroundStyle"
+  size:
+    height: 45
+returnPrimaryKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "chevron.up"
+rimeSchema: null
+s2tToggleStyleNotification_simp:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "simpStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: false
+s2tToggleStyleNotification_tran:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "tranStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: true
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87
+sevenButton:
+  action:
+    symbol: "7"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "sevenButtonForegroundStyle"
+  size:
+    width: "1/3"
+sevenButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "7"
+simpStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "简"
+sixButton:
+  action:
+    symbol: "6"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "sixButtonForegroundStyle"
+  size:
+    width: "1/3"
+sixButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "6"
+spaceButton:
+  action: "space"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "spaceButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+spaceButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "空格"
+systemButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "ffffff19"
+  normalLowerEdgeColor: "00000080"
+systemButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "$returnKeyType"
+t9SymButton:
+  backgroundStyle: "systemButtonBackgroundStyle"
+  cellStyle: "t9SymbolsCollectionCellStyle"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  type: "numericSymbols"
+t9SymbolsCollectionCellStyle:
+  backgroundStyle: "t9SymbolsCollectionCellStyleBG"
+  foregroundStyle: "t9SymbolsCollectionCellStyleFG"
+t9SymbolsCollectionCellStyleBG:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "23c891"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+t9SymbolsCollectionCellStyleFG:
+  badgeFontSize: 8
+  buttonStyleType: "text"
+  fontSize: 16
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+threeButton:
+  action:
+    symbol: "3"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "threeButtonForegroundStyle"
+  size:
+    width: "1/3"
+threeButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "3"
+toggle_RButton:
+  action:
+    symbol: "."
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "toggle_RButtonForegroundStyle"
+  size:
+    width: "1/3"
+toggle_RButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "."
+toolbarBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+toolbarButtonForegroundStyle10:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "keyboard.onehanded.right"
+toolbarButtonForegroundStyle11:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "keyboard.onehanded.left"
+toolbarButtonForegroundStyle12:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "speedometer"
+toolbarButtonForegroundStyle13:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "terminal"
+toolbarButtonForegroundStyle14:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "switch.2"
+toolbarButtonForegroundStyle3:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "link"
+toolbarButtonForegroundStyle4:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  highlightSystemImageName: "cube.fill"
+  normalColor: "D2D2D2CC"
+  systemImageName: "cube"
+toolbarButtonForegroundStyle5:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "clipboard"
+toolbarButtonForegroundStyle6:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "function"
+toolbarButtonForegroundStyle7:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  highlightSystemImageName: "pawprint.fill"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pawprint"
+toolbarButtonForegroundStyle8:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "plus.forwardslash.minus"
+toolbarButtonRealBackgroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 45
+  highlightColor: "d1d1d165"
+  normalColor: "ffffff33"
+  systemImageName: "circlebadge.fill"
+toolbarButtonStyle10:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle10"
+toolbarButtonStyle11:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle11"
+toolbarButtonStyle12:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle12"
+toolbarButtonStyle13:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle13"
+toolbarButtonStyle14:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle14"
+toolbarButtonStyle15:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$traditionalization"
+      conditionValue: true
+      styleName:
+        - "tranStyle"
+    - conditionKey: "rime$traditionalization"
+      conditionValue: false
+      styleName:
+        - "simpStyle"
+  notification:
+    - "s2tToggleStyleNotification_simp"
+    - "s2tToggleStyleNotification_tran"
+toolbarButtonStyle16:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: true
+      styleName:
+        - "enStyle"
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: false
+      styleName:
+        - "cnStyle"
+  notification:
+    - "c2eToggleStyleNotification_cn"
+    - "c2eToggleStyleNotification_en"
+toolbarButtonStyle3:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle3"
+toolbarButtonStyle4:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle4"
+toolbarButtonStyle5:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle5"
+toolbarButtonStyle6:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle6"
+toolbarButtonStyle7:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle7"
+toolbarButtonStyle8:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle8"
+toolbarButtonStyle9:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$prediction"
+      conditionValue: false
+      styleName:
+        - "predOffStyle"
+    - conditionKey: "rime$prediction"
+      conditionValue: true
+      styleName:
+        - "predOnStyle"
+  notification:
+    - "predictionToggleStyleNotification_on"
+    - "predictionToggleStyleNotification_off"
+toolbarHeight: "5.33vh"
+toolbarLayout:
+  - HStack:
+      subviews:
+        - Cell: "primaryButton"
+        - Cell: "horizontalPlaceholderButton"
+        - Cell: "horizontalSymbolsCollection"
+        - Cell: "dismissKeyboardButton"
+toolbarStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+tranStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "繁"
+twoButton:
+  action:
+    symbol: "2"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "twoButtonForegroundStyle"
+  size:
+    width: "1/3"
+twoButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "2"
+verticalCandidateBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+verticalCandidateCellStyle:
+  commentColor: "cfcfcf"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "d1d1d165"
+  indexColor: "5c5c5c"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 6
+    left: 3
+    right: 3
+    top: 6
+  preferredBackgroundColor: "00000000"
+  preferredCommentColor: "dfdfdf"
+  preferredIndexColor: "dfdfdfff"
+  preferredTextColor: "00E582ff"
+  textColor: "dfdfdf"
+  textFontSize: 20
+  textFontWeight: "regular"
+verticalCandidatesCollection:
+  candidateStyle: "verticalCandidateCellStyle"
+  maxColumns: 6
+  maxRows: 5
+  separatorColor: "383838"
+  size:
+    width: "available"
+  type: "verticalCandidates"
+verticalCandidatesLayout:
+  - VStack:
+      subviews:
+        - Cell: "verticalCandidatesCollection"
+  - VStack:
+      style: "verticalLastColStyle"
+      subviews:
+        - Cell: "returnPrimaryKeyboardButton"
+        - Cell: "verticalPlaceholderButton1"
+        - Cell: "verticalPlaceholderButton2"
+verticalCandidatesStyle:
+  backgroundStyle: "verticalCandidateBackgroundStyle"
+verticalLastColStyle:
+  size:
+    width: 45
+verticalPlaceholderButton1:
+  action:
+    shortcut: "#verticalCandidatesPageUp"
+  size:
+    height: "available"
+verticalPlaceholderButton2:
+  action:
+    shortcut: "#verticalCandidatesPageDown"
+  size:
+    height: "available"
+zeroButton:
+  action:
+    symbol: "0"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "zeroButtonForegroundStyle"
+  size:
+    width: "1/3"
+zeroButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "0"

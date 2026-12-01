@@ -1,0 +1,303 @@
+floatKeyboardAlpha: 0.1
+floatKeyboardLockedState: false
+floatTargetScale:
+  x: 0.45
+  "y": 0.8
+floatingButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 9
+  highlightColor: "ffffff19"
+  insets:
+    bottom: 5
+    left: 5
+    right: 5
+    top: 5
+  normalColor: "3a4f4f"
+floatingButtonIconStyle1:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "doc.badge.gearshape"
+floatingButtonIconStyle2:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "hand.draw"
+floatingButtonIconStyle3:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "hand.tap"
+floatingButtonIconStyle4:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "rectangle.grid.2x2"
+floatingButtonIconStyle5:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "rectangle.split.2x1"
+floatingButtonIconStyle6:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "paintpalette"
+floatingButtonIconStyle7:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "textformat.size"
+floatingButtonIconStyle8:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.45
+  fontSize: 20
+  highlightColor: "00E582"
+  normalColor: "feffff"
+  systemImageName: "arrow.up.and.down"
+floatingButtonLabelStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "主文件"
+floatingButtonLabelStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "划动数据"
+floatingButtonLabelStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "长按数据"
+floatingButtonLabelStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "工具栏配置"
+floatingButtonLabelStyle5:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "布局模式"
+floatingButtonLabelStyle6:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "颜色主题"
+floatingButtonLabelStyle7:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "字体大小"
+floatingButtonLabelStyle8:
+  buttonStyleType: "text"
+  center:
+    "y": 0.75
+  fontSize: 11
+  highlightColor: "00E582"
+  normalColor: "feffffcc"
+  text: "高度调节"
+floatingButtonStyle1:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/main.jsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle1"
+    - "floatingButtonLabelStyle1"
+floatingButtonStyle2:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/swipe.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle2"
+    - "floatingButtonLabelStyle2"
+floatingButtonStyle3:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/hintSymbols.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle3"
+    - "floatingButtonLabelStyle3"
+floatingButtonStyle4:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/toolbarAction.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle4"
+    - "floatingButtonLabelStyle4"
+floatingButtonStyle5:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/other.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle5"
+    - "floatingButtonLabelStyle5"
+floatingButtonStyle6:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/color.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle6"
+    - "floatingButtonLabelStyle6"
+floatingButtonStyle7:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/font.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle7"
+    - "floatingButtonLabelStyle7"
+floatingButtonStyle8:
+  action:
+    openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/layouts/height.libsonnet"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle:
+    - "floatingButtonIconStyle8"
+    - "floatingButtonLabelStyle8"
+horizontalSymbolsCollectionRow1:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource1"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 4
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow2:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource2"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 4
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource1:
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/main.jsonnet"
+    label: "1"
+    styleName: "floatingButtonStyle1"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/swipe.libsonnet"
+    label: "2"
+    styleName: "floatingButtonStyle2"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/hintSymbols.libsonnet"
+    label: "3"
+    styleName: "floatingButtonStyle3"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/inputs/toolbarAction.libsonnet"
+    label: "4"
+    styleName: "floatingButtonStyle4"
+horizontalSymbolsDataSource2:
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/other.libsonnet"
+    label: "5"
+    styleName: "floatingButtonStyle5"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/color.libsonnet"
+    label: "6"
+    styleName: "floatingButtonStyle6"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/basic/font.libsonnet"
+    label: "7"
+    styleName: "floatingButtonStyle7"
+  - action:
+      openURL: "hamster3://com.ihsiao.apps.hamster3/finder?action=openSkinsFile&fileURL=jsonnet/lib/layouts/height.libsonnet"
+    label: "8"
+    styleName: "floatingButtonStyle8"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 16
+  normalColor: "1b2c2d"
+keyboardLayout:
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle1"
+        - Cell: "floatingButtonStyle2"
+        - Cell: "floatingButtonStyle3"
+        - Cell: "floatingButtonStyle4"
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle5"
+        - Cell: "floatingButtonStyle6"
+        - Cell: "floatingButtonStyle7"
+        - Cell: "floatingButtonStyle8"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+  insets:
+    bottom: 6
+    left: 6
+    right: 6
+    top: 6
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87

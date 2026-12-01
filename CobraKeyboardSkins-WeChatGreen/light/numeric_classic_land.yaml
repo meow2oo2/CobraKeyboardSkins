@@ -1,0 +1,2893 @@
+alphabeticButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "00103429"
+  highlightLowerEdgeColor: "0000004D"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "feffff"
+  normalLowerEdgeColor: "0000004D"
+backButton:
+  action: "returnPrimaryKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "backButtonBackgroundStyle"
+  foregroundStyle:
+    - "backButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+backButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "feffff"
+  highlightLowerEdgeColor: "0000004D"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "23C891"
+  normalLowerEdgeColor: "0000004D"
+backButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "feffff"
+  systemImageName: "arrow.left"
+backspaceButton:
+  action: "backspace"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "backspaceButtonForegroundStyle"
+  repeatAction: "backspace"
+  size:
+    height:
+      percentage: 0.25
+  swipeDownAction:
+    shortcut: "#undo"
+  swipeUpAction:
+    shortcutCommand: "#deleteText"
+backspaceButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "000000"
+  highlightSystemImageName: "delete.left.fill"
+  normalColor: "000000"
+  systemImageName: "delete.left"
+blueButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "feffff"
+  highlightLowerEdgeColor: "0000004D"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "23C891"
+  normalLowerEdgeColor: "0000004D"
+blueButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "000000"
+  normalColor: "feffff"
+  text: "$returnKeyType"
+c2eToggleStyleNotification_cn:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "cnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: false
+c2eToggleStyleNotification_en:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "enStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: true
+candidateContextMenu:
+  - action:
+      sendKeys: "Control+Shift+dollar"
+    name: "s2t"
+candidateStateButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "candidateStateButtonForegroundStyle"
+  size:
+    width: 45
+candidateStateButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "00103412"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "57575701"
+candidateStateButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "000000"
+  normalColor: "000000"
+  systemImageName: "chevron.down"
+candidateStateButtonSeparatorForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: -0.01
+    "y": 0.56
+  fontSize: 33
+  fontWeight: "ultraLight"
+  highlightColor: "57575791"
+  normalColor: "57575791"
+  systemImageName: "poweron"
+category:
+  - "常用"
+  - "中文"
+  - "英文"
+  - "数学"
+  - "角标"
+  - "序号"
+  - "音标"
+  - "平假"
+  - "片假"
+  - "箭头"
+  - "特殊"
+  - "拼音"
+  - "注音"
+  - "竖标"
+  - "部首"
+  - "俄文"
+  - "希腊"
+  - "拉丁"
+  - "制表"
+  - "土音"
+  - "表情"
+classSymButton:
+  backgroundStyle: "systemButtonBackgroundStyle"
+  cellStyle: "collectionLeftCellStyle"
+  dataSource: "category"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  type: "classifiedSymbols"
+cnStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  text: "中"
+collectionLeftCellStyle:
+  backgroundStyle: "collectionLeftCellStyleBG"
+  foregroundStyle: "collectionLeftCellStyleFG"
+collectionLeftCellStyleBG:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "23c891"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+collectionLeftCellStyleFG:
+  badgeFontSize: 8
+  buttonStyleType: "text"
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "000000"
+collectionRightCellStyle:
+  backgroundStyle: "collectionRightCellStyleBG"
+  foregroundStyle: "collectionRightCellStyleFG"
+collectionRightCellStyleBG:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "23c891"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+collectionRightCellStyleFG:
+  badgeFontSize: 8
+  badgeHighlightColor: "feffff"
+  badgeNormalColor: "57575791"
+  buttonStyleType: "text"
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "000000"
+dismissKeyboardButton:
+  action: "dismissKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "dismissKeyboardButtonForegroundStyle"
+  size:
+    width: "1/15"
+dismissKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "chevron.down"
+eightButton:
+  action:
+    symbol: "8"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "eightButtonForegroundStyle"
+  size:
+    width: "1/3"
+eightButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "8"
+enStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  text: "英"
+enterButton:
+  action: "enter"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonBackgroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonForegroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonForegroundStyle"
+  notification: "enterPreeditStateStyleNotification"
+  size:
+    height:
+      percentage: 0.25
+  swipeUpAction:
+    shortcutCommand: "#换行"
+enterPreeditStateStyleNotification:
+  backgroundStyle: "blueButtonBackgroundStyle"
+  foregroundStyle: "blueButtonForegroundStyle"
+  notificationType: "preeditChanged"
+fiveButton:
+  action:
+    symbol: "5"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "fiveButtonForegroundStyle"
+  size:
+    width: "1/3"
+fiveButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "5"
+fourButton:
+  action:
+    symbol: "4"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "fourButtonForegroundStyle"
+  size:
+    width: "1/3"
+fourButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "4"
+fun_RButton:
+  action:
+    keyboardType: "emojis"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "fun_RButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+fun_RButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "000000"
+  highlightSystemImageName: "smiley.fill"
+  normalColor: "000000"
+  systemImageName: "smiley"
+halfVStackStyle:
+  size:
+    width:
+      percentage: 0.45
+horizontalCandidateCellStyle:
+  commentColor: "505050ff"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "FCFFFFE0"
+  indexColor: "5f5f5fff"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 1
+    left: 0
+    right: 0
+    top: 2
+  preferredBackgroundColor: "FCFFFFE0"
+  preferredCommentColor: "505050ff"
+  preferredIndexColor: "5f5f5fff"
+  preferredTextColor: "00B552FF"
+  textColor: "303030ff"
+  textFontSize: 20
+  textFontWeight: "regular"
+horizontalCandidatesCollection:
+  candidateStyle: "horizontalCandidateCellStyle"
+  insets:
+    bottom: 0
+    left: 2
+    right: 2
+    top: 6
+  interCellSpacing: 6
+  maxColumns: 15
+  size:
+    width: "available"
+  type: "horizontalCandidates"
+horizontalCandidatesLayout:
+  - HStack:
+      subviews:
+        - Cell: "horizontalCandidatesCollection"
+        - Cell: "candidateStateButton"
+horizontalCandidatesStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+horizontalPlaceholderButton:
+  action: "none"
+  size:
+    width: "1/15"
+horizontalSymbolsCollection:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 11
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource:
+  - action:
+      floatKeyboardType: "panel_app"
+    label: "3"
+    styleName: "toolbarButtonStyle3"
+  - action:
+      shortcutCommand: "#showPhraseView"
+    label: "4"
+    styleName: "toolbarButtonStyle4"
+  - action:
+      shortcutCommand: "#showPasteboardView"
+    label: "5"
+    styleName: "toolbarButtonStyle5"
+  - action:
+      shortcutCommand: "#toggleScriptView"
+    label: "6"
+    styleName: "toolbarButtonStyle6"
+  - action:
+      keyboardType: "emojis"
+    label: "7"
+    styleName: "toolbarButtonStyle7"
+  - action:
+      keyboardType: "symbolic"
+    label: "8"
+    styleName: "toolbarButtonStyle8"
+  - action:
+      rimeOption: "prediction"
+    label: "9"
+    styleName: "toolbarButtonStyle9"
+  - action:
+      shortcutCommand: "#右手模式"
+    label: "10"
+    styleName: "toolbarButtonStyle10"
+  - action:
+      shortcutCommand: "#左手模式"
+    label: "11"
+    styleName: "toolbarButtonStyle11"
+  - action:
+      shortcutCommand: "#keyboardPerformance"
+    label: "12"
+    styleName: "toolbarButtonStyle12"
+  - action:
+      shortcutCommand: "#toggleCommandView"
+    label: "13"
+    styleName: "toolbarButtonStyle13"
+  - action:
+      shortcutCommand: "#RimeSwitcher"
+    label: "14"
+    styleName: "toolbarButtonStyle14"
+  - action:
+      shortcutCommand: "#简繁切换"
+    label: "15"
+    styleName: "toolbarButtonStyle15"
+  - action:
+      shortcutCommand: "#中英切换"
+    label: "16"
+    styleName: "toolbarButtonStyle16"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "312C2D01"
+keyboardHeight: "46.15vh"
+keyboardLayout:
+  - VStack:
+      style: "halfVStackStyle"
+      subviews:
+        - VStack:
+            style: "narrowVStackStylex"
+            subviews:
+              - Cell: "classSymButton"
+        - VStack:
+            subviews:
+              - Cell: "verticalCandidatesButton"
+  - VStack:
+      subviews:
+        - VStack:
+            style: "narrowVStackStyle"
+            subviews:
+              - Cell: "t9SymButton"
+              - Cell: "backButton"
+        - VStack:
+            subviews:
+              - HStack:
+                  subviews:
+                    - Cell: "oneButton"
+                    - Cell: "twoButton"
+                    - Cell: "threeButton"
+              - HStack:
+                  subviews:
+                    - Cell: "fourButton"
+                    - Cell: "fiveButton"
+                    - Cell: "sixButton"
+              - HStack:
+                  subviews:
+                    - Cell: "sevenButton"
+                    - Cell: "eightButton"
+                    - Cell: "nineButton"
+              - HStack:
+                  subviews:
+                    - Cell: "ottButton"
+                    - Cell: "zeroButton"
+                    - Cell: "toggle_RButton"
+        - VStack:
+            style: "narrowVStackStyle"
+            subviews:
+              - Cell: "backspaceButton"
+              - Cell: "spaceButton"
+              - Cell: "fun_RButton"
+              - Cell: "enterButton"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+narrowVStackStyle:
+  size:
+    width:
+      percentage: 0.17
+narrowVStackStylex:
+  size:
+    width:
+      percentage: 0.18
+nineButton:
+  action:
+    symbol: "9"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "nineButtonForegroundStyle"
+  size:
+    width: "1/3"
+nineButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "9"
+oneButton:
+  action:
+    symbol: "1"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "oneButtonForegroundStyle"
+  size:
+    width: "1/3"
+oneButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "1"
+ottButton:
+  action:
+    keyboardType: "symbolic_26"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "ottButtonForegroundStyle"
+    - "ottButtonUpForegroundStyle"
+    - "ottButtonDownForegroundStyle"
+  size:
+    width: "1/3"
+  swipeDownAction:
+    keyboardType: "emojis"
+  swipeUpAction:
+    keyboardType: "symbolic"
+ottButtonDownForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.5
+    "y": 0.82
+  fontSize: 8
+  highlightColor: "433C3C99"
+  normalColor: "433C3C01"
+ottButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "符号"
+ottButtonUpForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.78
+    "y": 0.3
+  fontSize: 11
+  highlightColor: "433C3C99"
+  normalColor: "433C3C01"
+predOffStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "pencil.slash"
+predOnStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "pencil.line"
+predictCloseButton:
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "predictCloseButtonForegroundStyle"
+predictCloseButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "000000"
+  normalColor: "000000"
+  systemImageName: "xmark"
+predictionToggleStyleNotification_off:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOffStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: false
+predictionToggleStyleNotification_on:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: true
+preeditBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "312C2D01"
+preeditForegroundStyle:
+  buttonStyleType: "text"
+  fontSize: 13
+  normalColor: "000000"
+preeditHeight: "2.31vh"
+preeditStyle:
+  backgroundStyle: "preeditBackgroundStyle"
+  foregroundStyle: "preeditForegroundStyle"
+  insets:
+    left: 12
+primaryButton:
+  action:
+    floatKeyboardType: "panel_menu"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "primaryButtonForegroundStyle"
+  size:
+    width: "1/15"
+primaryButtonForegroundStyle:
+  buttonStyleType: "fileImage"
+  center:
+    "y": 0.48
+  highlightImage:
+    file: "logo"
+    image: "IMG1"
+  insets:
+    bottom: 3
+    left: 5
+    right: 5
+    top: 3
+  normalImage:
+    file: "logo"
+    image: "IMG1"
+returnPrimaryKeyboardButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "returnPrimaryKeyboardButtonForegroundStyle"
+  size:
+    height: 45
+returnPrimaryKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "000000"
+  normalColor: "000000"
+  systemImageName: "chevron.up"
+rimeSchema: null
+s2tToggleStyleNotification_simp:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "simpStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: false
+s2tToggleStyleNotification_tran:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "tranStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: true
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87
+sevenButton:
+  action:
+    symbol: "7"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "sevenButtonForegroundStyle"
+  size:
+    width: "1/3"
+sevenButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "7"
+simpStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  text: "简"
+sixButton:
+  action:
+    symbol: "6"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "sixButtonForegroundStyle"
+  size:
+    width: "1/3"
+sixButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "6"
+spaceButton:
+  action: "space"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "spaceButtonForegroundStyle"
+  size:
+    height:
+      percentage: 0.25
+spaceButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "空格"
+systemButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "feffff"
+  highlightLowerEdgeColor: "0000004D"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "00103429"
+  normalLowerEdgeColor: "0000004D"
+systemButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "$returnKeyType"
+t9SymButton:
+  backgroundStyle: "systemButtonBackgroundStyle"
+  cellStyle: "t9SymbolsCollectionCellStyle"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  type: "numericSymbols"
+t9SymbolsCollectionCellStyle:
+  backgroundStyle: "t9SymbolsCollectionCellStyleBG"
+  foregroundStyle: "t9SymbolsCollectionCellStyleFG"
+t9SymbolsCollectionCellStyleBG:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "23c891"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+t9SymbolsCollectionCellStyleFG:
+  badgeFontSize: 8
+  buttonStyleType: "text"
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "000000"
+threeButton:
+  action:
+    symbol: "3"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "threeButtonForegroundStyle"
+  size:
+    width: "1/3"
+threeButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "3"
+toggle_RButton:
+  action:
+    symbol: "."
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "toggle_RButtonForegroundStyle"
+  size:
+    width: "1/3"
+toggle_RButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "."
+toolbarBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "312C2D01"
+toolbarButtonForegroundStyle10:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "keyboard.onehanded.right"
+toolbarButtonForegroundStyle11:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "keyboard.onehanded.left"
+toolbarButtonForegroundStyle12:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "speedometer"
+toolbarButtonForegroundStyle13:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "terminal"
+toolbarButtonForegroundStyle14:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "switch.2"
+toolbarButtonForegroundStyle3:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "link"
+toolbarButtonForegroundStyle4:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  highlightSystemImageName: "cube.fill"
+  normalColor: "4F4F4FC4"
+  systemImageName: "cube"
+toolbarButtonForegroundStyle5:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "clipboard"
+toolbarButtonForegroundStyle6:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "function"
+toolbarButtonForegroundStyle7:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  highlightSystemImageName: "pawprint.fill"
+  normalColor: "4F4F4FC4"
+  systemImageName: "pawprint"
+toolbarButtonForegroundStyle8:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  systemImageName: "plus.forwardslash.minus"
+toolbarButtonRealBackgroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 45
+  highlightColor: "00103429"
+  normalColor: "feffff"
+  systemImageName: "circlebadge.fill"
+toolbarButtonStyle10:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle10"
+toolbarButtonStyle11:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle11"
+toolbarButtonStyle12:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle12"
+toolbarButtonStyle13:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle13"
+toolbarButtonStyle14:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle14"
+toolbarButtonStyle15:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$traditionalization"
+      conditionValue: true
+      styleName:
+        - "tranStyle"
+    - conditionKey: "rime$traditionalization"
+      conditionValue: false
+      styleName:
+        - "simpStyle"
+  notification:
+    - "s2tToggleStyleNotification_simp"
+    - "s2tToggleStyleNotification_tran"
+toolbarButtonStyle16:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: true
+      styleName:
+        - "enStyle"
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: false
+      styleName:
+        - "cnStyle"
+  notification:
+    - "c2eToggleStyleNotification_cn"
+    - "c2eToggleStyleNotification_en"
+toolbarButtonStyle3:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle3"
+toolbarButtonStyle4:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle4"
+toolbarButtonStyle5:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle5"
+toolbarButtonStyle6:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle6"
+toolbarButtonStyle7:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle7"
+toolbarButtonStyle8:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle8"
+toolbarButtonStyle9:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$prediction"
+      conditionValue: false
+      styleName:
+        - "predOffStyle"
+    - conditionKey: "rime$prediction"
+      conditionValue: true
+      styleName:
+        - "predOnStyle"
+  notification:
+    - "predictionToggleStyleNotification_on"
+    - "predictionToggleStyleNotification_off"
+toolbarHeight: "10.26vh"
+toolbarLayout:
+  - HStack:
+      subviews:
+        - Cell: "primaryButton"
+        - Cell: "horizontalPlaceholderButton"
+        - Cell: "horizontalSymbolsCollection"
+        - Cell: "dismissKeyboardButton"
+toolbarStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+tranStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00B552"
+  normalColor: "4F4F4FC4"
+  text: "繁"
+twoButton:
+  action:
+    symbol: "2"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "twoButtonForegroundStyle"
+  size:
+    width: "1/3"
+twoButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "2"
+verticalCandidateBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "312C2D01"
+verticalCandidateCellStyle:
+  commentColor: "505050ff"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "FCFFFFE0"
+  indexColor: "5f5f5fff"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 6
+    left: 3
+    right: 3
+    top: 6
+  preferredBackgroundColor: "00000000"
+  preferredCommentColor: "505050ff"
+  preferredIndexColor: "5f5f5fff"
+  preferredTextColor: "00B552FF"
+  textColor: "303030ff"
+  textFontSize: 20
+  textFontWeight: "regular"
+verticalCandidatesButton:
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  cellStyle: "collectionRightCellStyle"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  type: "subClassifiedSymbols"
+verticalCandidatesCollection:
+  candidateStyle: "verticalCandidateCellStyle"
+  maxColumns: 8
+  maxRows: 5
+  separatorColor: "ADADAD"
+  size:
+    width: "available"
+  type: "verticalCandidates"
+verticalCandidatesLayout:
+  - VStack:
+      subviews:
+        - Cell: "verticalCandidatesCollection"
+  - VStack:
+      style: "verticalLastColStyle"
+      subviews:
+        - Cell: "returnPrimaryKeyboardButton"
+        - Cell: "verticalPlaceholderButton1"
+        - Cell: "verticalPlaceholderButton2"
+verticalCandidatesStyle:
+  backgroundStyle: "verticalCandidateBackgroundStyle"
+verticalLastColStyle:
+  size:
+    width: 45
+verticalPlaceholderButton1:
+  action:
+    shortcut: "#verticalCandidatesPageUp"
+  size:
+    height: "available"
+verticalPlaceholderButton2:
+  action:
+    shortcut: "#verticalCandidatesPageDown"
+  size:
+    height: "available"
+zeroButton:
+  action:
+    symbol: "0"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "zeroButtonForegroundStyle"
+  size:
+    width: "1/3"
+zeroButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "000000"
+  normalColor: "000000"
+  text: "0"
+"中文":
+  - "《》"
+  - "‘’"
+  - "〈〉"
+  - "·"
+  - ""
+  - "ˉ"
+  - "ˇ"
+  - "¨"
+  - "々"
+  - "‖"
+  - "∶"
+  - "＂"
+  - "＇"
+  - "｀"
+  - "｜"
+  - "〃"
+  - "〔〕"
+  - "「」"
+  - "『』"
+  - "．"
+  - "〖〗"
+  - "【】"
+  - "［］"
+  - "｛｝"
+  - "："
+  - "；"
+  - "（）"
+  - "——"
+  - "“”"
+  - "……"
+  - "～"
+  - "、"
+  - "？"
+  - "！"
+  - "，"
+  - "。"
+  - "㊊"
+  - "㊋"
+  - "㊌"
+  - "㊍"
+  - "㊎"
+  - "㊏"
+  - "㊐"
+  - "㊑"
+  - "㊒"
+  - "㊓"
+  - "㊔"
+  - "㊕"
+  - "㊖"
+  - "㊗"
+  - "㊘"
+  - "㊙"
+  - "㊚"
+  - "㊛"
+  - "㊜"
+  - "㊝"
+  - "㊞"
+  - "㊟"
+  - "㊠"
+  - "㊡"
+  - "㊢"
+  - "㊤"
+  - "㊥"
+  - "㊦"
+  - "㊧"
+  - "㊨"
+  - "㊩"
+  - "㊪"
+  - "㊫"
+  - "㊬"
+  - "㊭"
+  - "㊮"
+  - "㊯"
+  - "㊰"
+"俄文":
+  - "а"
+  - "б"
+  - "в"
+  - "г"
+  - "д"
+  - "е"
+  - "ё"
+  - "ж"
+  - "з"
+  - "и"
+  - "й"
+  - "к"
+  - "л"
+  - "м"
+  - "н"
+  - "о"
+  - "п"
+  - "р"
+  - "с"
+  - "т"
+  - "у"
+  - "ф"
+  - "х"
+  - "ц"
+  - "ч"
+  - "ш"
+  - "щ"
+  - "ъ"
+  - "ы"
+  - "ь"
+  - "э"
+  - "ю"
+  - "я"
+  - "А"
+  - "Б"
+  - "В"
+  - "Г"
+  - "Д"
+  - "Е"
+  - "Ё"
+  - "Ж"
+  - "З"
+  - "И"
+  - "Й"
+  - "К"
+  - "Л"
+  - "М"
+  - "Н"
+  - "О"
+  - "П"
+  - "Р"
+  - "С"
+  - "Т"
+  - "У"
+  - "Ф"
+  - "Х"
+  - "Ц"
+  - "Ч"
+  - "Ш"
+  - "Щ"
+  - "Ъ"
+  - "Ы"
+  - "Ь"
+  - "Э"
+  - "Ю"
+  - "Я"
+"制表":
+  - "┝"
+  - "┞"
+  - "┟"
+  - "┠"
+  - "┡"
+  - "┢"
+  - "═"
+  - "╞"
+  - "╟"
+  - "╡"
+  - "╢"
+  - "╪"
+  - "┭"
+  - "┮"
+  - "┯"
+  - "┰"
+  - "┱"
+  - "┲"
+  - "║"
+  - "╤"
+  - "╥"
+  - "╧"
+  - "╨"
+  - "╫"
+  - "┥"
+  - "┦"
+  - "┧"
+  - "┨"
+  - "┩"
+  - "┪"
+  - "┽"
+  - "┾"
+  - "┿"
+  - "╀"
+  - "╁"
+  - "╂"
+  - "┵"
+  - "┶"
+  - "┷"
+  - "┸"
+  - "┹"
+  - "┺"
+  - "╄"
+  - "╅"
+  - "╆"
+  - "╇"
+  - "╈"
+  - "╉"
+  - "┈"
+  - "┉"
+  - "┊"
+  - "┋"
+  - "╃"
+  - "╊"
+  - "┍"
+  - "┑"
+  - "┕"
+  - "┙"
+  - "┎"
+  - "┒"
+  - "┖"
+  - "┚"
+  - "╒"
+  - "╕"
+  - "╘"
+  - "╛"
+  - "╓"
+  - "╖"
+  - "╙"
+  - "╜"
+  - "┄"
+  - "┅"
+  - "┆"
+  - "┇"
+  - "┌"
+  - "┬"
+  - "┐"
+  - "├"
+  - "┼"
+  - "┤"
+  - "└"
+  - "┴"
+  - "┘"
+  - "┏"
+  - "┳"
+  - "┓"
+  - "┣"
+  - "╋"
+  - "┫"
+  - "┗"
+  - "┻"
+  - "┛"
+  - "╔"
+  - "╦"
+  - "╗"
+  - "╠"
+  - "╬"
+  - "╣"
+  - "╚"
+  - "╩"
+  - "╝"
+"土音":
+  - "ᐁ"
+  - "ᐂ"
+  - "ᐃ"
+  - "ᐄ"
+  - "ᐅ"
+  - "ᐆ"
+  - "ᐇ"
+  - "ᐈ"
+  - "ᐉ"
+  - "ᐊ"
+  - "ᐋ"
+  - "ᐒ"
+  - "ᐓ"
+  - "ᐜ"
+  - "ᐷ"
+  - "ᐶ"
+  - "ᐵ"
+  - "ᐴ"
+  - "ᐳ"
+  - "ᑄ"
+  - "ᑅ"
+  - "ᑌ"
+  - "ᑍ"
+  - "ᑏ"
+  - "ᑎ"
+  - "ᑒ"
+  - "ᑓ"
+  - "ᑔ"
+  - "ᑞ"
+  - "ᑡ"
+  - "ᑫ"
+  - "ᑬ"
+  - "ᑭ"
+  - "ᑮ"
+  - "ᑯ"
+  - "ᑱ"
+  - "ᑰ"
+  - "ᑳ"
+  - "ᑴ"
+  - "ᑷ"
+  - "ᒎ"
+  - "ᒏ"
+  - "ᒑ"
+  - "ᒠ"
+  - "ᒢ"
+  - "ᒡ"
+  - "ᒤ"
+  - "ᒥ"
+  - "ᒦ"
+  - "ᓀ"
+  - "ᓂ"
+  - "ᓁ"
+  - "ᓃ"
+  - "ᓄ"
+  - "ᓉ"
+  - "ᓋ"
+  - "ᓔ"
+  - "ᓖ"
+  - "ᓙ"
+  - "ᓛ"
+  - "ᓳ"
+  - "ᓻ"
+  - "ᓵ"
+  - "ᓲ"
+  - "ᓰ"
+  - "ᔂ"
+  - "ᓿ"
+  - "ᓾ"
+  - "ᗤ"
+  - "ᗥ"
+  - "ᗦ"
+  - "ᘑ"
+  - "ᘗ"
+  - "ᘜ"
+  - "ᘲ"
+  - "ᙀ"
+  - "ᙁ"
+"希腊":
+  - "Α"
+  - "Β"
+  - "Γ"
+  - "Δ"
+  - "Ε"
+  - "Ζ"
+  - "Η"
+  - "Θ"
+  - "Ι"
+  - "Κ"
+  - "Λ"
+  - "Μ"
+  - "Ν"
+  - "Ξ"
+  - "Ο"
+  - "Π"
+  - "Ρ"
+  - "Σ"
+  - "Τ"
+  - "Υ"
+  - "Φ"
+  - "Χ"
+  - "Ψ"
+  - "Ω"
+  - "α"
+  - "β"
+  - "γ"
+  - "δ"
+  - "ε"
+  - "ζ"
+  - "η"
+  - "θ"
+  - "ι"
+  - "κ"
+  - "λ"
+  - "μ"
+  - "ν"
+  - "ξ"
+  - "ο"
+  - "π"
+  - "ρ"
+  - "σ"
+  - "τ"
+  - "υ"
+  - "φ"
+  - "χ"
+  - "ψ"
+  - "ω"
+"常用":
+  - "，"
+  - "。"
+  - "？"
+  - "！"
+  - "、"
+  - "."
+  - "……"
+  - "："
+  - ">"
+  - "@"
+"平假":
+  - "あ"
+  - "い"
+  - "う"
+  - "え"
+  - "お"
+  - "ぁ"
+  - "ぃ"
+  - "ぅ"
+  - "ぇ"
+  - "ぉ"
+  - "か"
+  - "き"
+  - "く"
+  - "け"
+  - "こ"
+  - "が"
+  - "ぎ"
+  - "ぐ"
+  - "げ"
+  - "ご"
+  - "さ"
+  - "し"
+  - "す"
+  - "せ"
+  - "そ"
+  - "ざ"
+  - "じ"
+  - "ず"
+  - "ぜ"
+  - "ぞ"
+  - "た"
+  - "ち"
+  - "つ"
+  - "て"
+  - "と"
+  - "だ"
+  - "ぢ"
+  - "づ"
+  - "で"
+  - "ど"
+  - "っ"
+  - "な"
+  - "に"
+  - "ぬ"
+  - "ね"
+  - "の"
+  - "は"
+  - "ひ"
+  - "ふ"
+  - "へ"
+  - "ほ"
+  - "ば"
+  - "び"
+  - "ぶ"
+  - "べ"
+  - "ぼ"
+  - "ぱ"
+  - "ぴ"
+  - "ぷ"
+  - "ぺ"
+  - "ぽ"
+  - "ま"
+  - "み"
+  - "む"
+  - "め"
+  - "も"
+  - "や"
+  - "ゆ"
+  - "よ"
+  - "ゃ"
+  - "ゅ"
+  - "ょ"
+  - "ら"
+  - "り"
+  - "る"
+  - "れ"
+  - "ろ"
+  - "わ"
+  - "を"
+  - "ん"
+  - "ゎ"
+"序号":
+  - "①"
+  - "②"
+  - "③"
+  - "④"
+  - "⑤"
+  - "⑥"
+  - "⑦"
+  - "⑧"
+  - "⑨"
+  - "⑩"
+  - "❶"
+  - "❷"
+  - "❸"
+  - "❹"
+  - "❺"
+  - "❻"
+  - "❼"
+  - "❽"
+  - "❾"
+  - "❿"
+  - "⓵"
+  - "⓶"
+  - "⓷"
+  - "⓸"
+  - "⓹"
+  - "⓺"
+  - "⓻"
+  - "⓼"
+  - "⓽"
+  - "⓾"
+  - "⒈"
+  - "⒉"
+  - "⒊"
+  - "⒋"
+  - "⒌"
+  - "⒍"
+  - "⒎"
+  - "⒏"
+  - "⒐"
+  - "⒑"
+  - "⑴"
+  - "⑵"
+  - "⑶"
+  - "⑷"
+  - "⑸"
+  - "⑹"
+  - "⑺"
+  - "⑻"
+  - "⑼"
+  - "⑽"
+  - "㈠"
+  - "㈡"
+  - "㈢"
+  - "㈣"
+  - "㈤"
+  - "㈥"
+  - "㈦"
+  - "㈧"
+  - "㈨"
+  - "㈩"
+  - "壹"
+  - "贰"
+  - "叁"
+  - "肆"
+  - "伍"
+  - "陆"
+  - "柒"
+  - "捌"
+  - "玖"
+  - "拾"
+  - "佰"
+  - "仟"
+  - "萬"
+  - "億"
+  - "ⅰ"
+  - "ⅱ"
+  - "ⅲ"
+  - "ⅳ"
+  - "ⅴ"
+  - "ⅵ"
+  - "ⅶ"
+  - "ⅷ"
+  - "ⅸ"
+  - "ⅹ"
+  - "Ⅰ"
+  - "Ⅱ"
+  - "Ⅲ"
+  - "Ⅳ"
+  - "Ⅴ"
+  - "Ⅵ"
+  - "Ⅶ"
+  - "Ⅷ"
+  - "Ⅸ"
+  - "Ⅹ"
+  - "Ⅺ"
+  - "Ⅻ"
+"拉丁":
+  - "À"
+  - "Á"
+  - "Â"
+  - "Ã"
+  - "Ä"
+  - "Å"
+  - "Ā"
+  - "Æ"
+  - "Ç"
+  - "È"
+  - "É"
+  - "Ê"
+  - "Ë"
+  - "Ē"
+  - "Ì"
+  - "Í"
+  - "Î"
+  - "Ï"
+  - "Ī"
+  - "Ð"
+  - "Ñ"
+  - "Ò"
+  - "Ó"
+  - "Ô"
+  - "Õ"
+  - "Ö"
+  - "Ō"
+  - "Ø"
+  - "Œ"
+  - "Ù"
+  - "Ú"
+  - "Û"
+  - "Ü"
+  - "Ū"
+  - "Ý"
+  - "Ÿ"
+  - "Þ"
+  - "Š"
+  - "à"
+  - "á"
+  - "â"
+  - "ã"
+  - "ä"
+  - "å"
+  - "æ"
+  - "ç"
+  - "è"
+  - "é"
+  - "ê"
+  - "ë"
+  - "ē"
+  - "ì"
+  - "í"
+  - "î"
+  - "ǐ"
+  - "ï"
+  - "ī"
+  - "ð"
+  - "ñ"
+  - "ò"
+  - "ó"
+  - "õ"
+  - "ǒ"
+  - "ô"
+  - "ö"
+  - "ō"
+  - "ø"
+  - "œ"
+  - "ù"
+  - "ú"
+  - "ǔ"
+  - "û"
+  - "ü"
+  - "ū"
+  - "ý"
+  - "þ"
+  - "š"
+  - "ÿ"
+"拼音":
+  - "ā"
+  - "á"
+  - "ǎ"
+  - "à"
+  - "ō"
+  - "ó"
+  - "ǒ"
+  - "ò"
+  - "ē"
+  - "é"
+  - "ě"
+  - "è"
+  - "ī"
+  - "í"
+  - "ǐ"
+  - "ì"
+  - "ū"
+  - "ú"
+  - "ǔ"
+  - "ù"
+  - "ǖ"
+  - "ǘ"
+  - "ǚ"
+  - "ǜ"
+  - "ü"
+"数学":
+  - "="
+  - "+"
+  - ""
+  - "·"
+  - "/"
+  - "×"
+  - "÷"
+  - "^"
+  - "＞"
+  - "＜"
+  - "≥"
+  - "≤"
+  - "≮"
+  - "≯"
+  - "≡"
+  - "≠"
+  - "≈"
+  - "≒"
+  - "±"
+  - "√"
+  - "³"
+  - "√"
+  - "π"
+  - "%"
+  - "‰"
+  - "％"
+  - "℅"
+  - "½"
+  - "⅓"
+  - "⅔"
+  - "¼"
+  - "¾"
+  - "∶"
+  - "∵"
+  - "∴"
+  - "∷"
+  - "㏒"
+  - "㏑"
+  - "∫"
+  - "∬"
+  - "∭"
+  - "∮"
+  - "∯"
+  - "∰"
+  - "∂"
+  - "∑"
+  - "∏"
+  - "∈"
+  - "∉"
+  - "∅"
+  - "⊂"
+  - "⊃"
+  - "⊆"
+  - "⊇"
+  - "⊄"
+  - "⊅"
+  - "⊊"
+  - "⊈"
+  - "⫋"
+  - "⫌"
+  - "∀"
+  - "∃"
+  - "∩"
+  - "∪"
+  - "∧"
+  - "∨"
+  - "⊙"
+  - "⊕"
+  - "∥"
+  - "⊥"
+  - "⌒"
+  - "∟"
+  - "∠"
+  - "△"
+  - "⊿"
+  - "∝"
+  - "∽"
+  - "∞"
+  - "≌"
+  - "°"
+  - "℃"
+  - "℉"
+  - "㎎"
+  - "㎏"
+  - "μ"
+  - "m"
+  - "㎜"
+  - "㎝"
+  - "㎞"
+  - "㎡"
+  - "m"
+  - "³"
+  - "㏄"
+  - "㏕"
+"注音":
+  - "ㄅ"
+  - "ㄆ"
+  - "ㄇ"
+  - "ㄈ"
+  - "ㄉ"
+  - "ㄊ"
+  - "ㄋ"
+  - "ㄌ"
+  - "ㄍ"
+  - "ㄎ"
+  - "ㄏ"
+  - "ㄐ"
+  - "ㄑ"
+  - "ㄒ"
+  - "ㄓ"
+  - "ㄔ"
+  - "ㄕ"
+  - "ㄖ"
+  - "ㄗ"
+  - "ㄘ"
+  - "ㄙ"
+  - "ㄧ"
+  - "ㄨ"
+  - "ㄩ"
+  - "ㄚ"
+  - "ㄛ"
+  - "ㄜ"
+  - "ㄝ"
+  - "ㄞ"
+  - "ㄟ"
+  - "ㄠ"
+  - "ㄡ"
+  - "ㄢ"
+  - "ㄣ"
+  - "ㄤ"
+  - "ㄥ"
+  - "ㄦ"
+"片假":
+  - "ア"
+  - "イ"
+  - "ウ"
+  - "エ"
+  - "オ"
+  - "ァ"
+  - "ィ"
+  - "ゥ"
+  - "ェ"
+  - "ォ"
+  - "カ"
+  - "キ"
+  - "ク"
+  - "ケ"
+  - "コ"
+  - "ガ"
+  - "ギ"
+  - "グ"
+  - "ゲ"
+  - "ゴ"
+  - "サ"
+  - "シ"
+  - "ス"
+  - "セ"
+  - "ソ"
+  - "ザ"
+  - "ジ"
+  - "ズ"
+  - "ゼ"
+  - "ゾ"
+  - "タ"
+  - "チ"
+  - "ツ"
+  - "テ"
+  - "ト"
+  - "ダ"
+  - "ヂ"
+  - "ヅ"
+  - "デ"
+  - "ド"
+  - "ッ"
+  - "ナ"
+  - "ニ"
+  - "ヌ"
+  - "ネ"
+  - "ノ"
+  - "ハ"
+  - "ヒ"
+  - "フ"
+  - "ヘ"
+  - "ホ"
+  - "バ"
+  - "ビ"
+  - "ブ"
+  - "ベ"
+  - "ボ"
+  - "パ"
+  - "ピ"
+  - "プ"
+  - "ペ"
+  - "ポ"
+  - "マ"
+  - "ミ"
+  - "ム"
+  - "メ"
+  - "モ"
+  - "ヤ"
+  - "ユ"
+  - "ヨ"
+  - "ャ"
+  - "ュ"
+  - "ョ"
+  - "ラ"
+  - "リ"
+  - "ル"
+  - "レ"
+  - "ロ"
+  - "ワ"
+  - "ヲ"
+  - "ン"
+  - "ヮ"
+"特殊":
+  - "△"
+  - "▽"
+  - "○"
+  - "◇"
+  - "□"
+  - "☆"
+  - "▷"
+  - "◁"
+  - "♤"
+  - "♡"
+  - "♢"
+  - "♧"
+  - "▲"
+  - "▼"
+  - "●"
+  - "◆"
+  - "■"
+  - "★"
+  - "▶"
+  - "◀"
+  - "♠"
+  - "♥"
+  - "♦"
+  - "♣"
+  - "囍"
+  - "☼"
+  - "☽"
+  - "☺"
+  - "◐"
+  - "☑"
+  - "√"
+  - "✔"
+  - "㏂"
+  - "☀"
+  - "☾"
+  - "♂"
+  - "☹"
+  - "◑"
+  - "×"
+  - "✕"
+  - "✘"
+  - "☚"
+  - "☛"
+  - "㏘"
+  - "▪"
+  - "•"
+  - "‥"
+  - "…"
+  - "▁"
+  - "▂"
+  - "▃"
+  - "▄"
+  - "▅"
+  - "▆"
+  - "▇"
+  - "█"
+  - "∷"
+  - "※"
+  - "░"
+  - "▒"
+  - "▓"
+  - "▏"
+  - "▎"
+  - "▍"
+  - "▌"
+  - "▋"
+  - "▊"
+  - "▉"
+  - "♩"
+  - "♪"
+  - "♫"
+  - "♬"
+  - "§"
+  - "〼"
+  - "◎"
+  - "¤"
+  - "۞"
+  - "℗"
+  - "®"
+  - "©"
+  - "♭"
+  - "♯"
+  - "♮"
+  - "‖"
+  - "¶"
+  - "卍"
+  - "卐"
+  - "▬"
+  - "〓"
+  - "℡"
+  - "™"
+  - "㏇"
+  - "☌"
+  - "☍"
+  - "☋"
+  - "☊"
+  - "㉿"
+  - "◮"
+  - "◪"
+  - "◔"
+  - "◕"
+  - "@"
+  - "㈱"
+  - "№"
+  - "♈"
+  - "♉"
+  - "♊"
+  - "♋"
+  - "♌"
+  - "♎"
+  - "♏"
+  - "♐"
+  - "♑"
+  - "♓"
+  - "♒"
+  - "♍"
+  - "☰"
+  - "☱"
+  - "☲"
+  - "☳"
+  - "☯"
+  - "☴"
+  - "☵"
+  - "☶"
+  - "☷"
+  - "*"
+  - "＊"
+  - "✲"
+  - "❈"
+  - "❉"
+  - "✿"
+  - "❀"
+  - "❃"
+  - "❁"
+  - "☸"
+  - "✖"
+  - "✚"
+  - "✪"
+  - "❤"
+  - "ღ"
+  - "❦"
+  - "❧"
+  - "₪"
+  - "✎"
+  - "✍"
+  - "📝"
+  - "✌"
+  - "☁"
+  - "☂"
+  - "☃"
+  - "☄"
+  - "♨"
+  - "☇"
+  - "☈"
+  - "☡"
+  - "➷"
+  - "⊹"
+  - "✉"
+  - "☏"
+  - "☢"
+  - "☣"
+  - "☠"
+  - "☮"
+  - "〄"
+  - "➹"
+  - "☩"
+  - "ஐ"
+  - "☎"
+  - "✈"
+  - "〠"
+  - "۩"
+  - "✙"
+  - "✟"
+  - "☤"
+  - "☥"
+  - "☦"
+  - "☧"
+  - "☨"
+  - "☫"
+  - "☬"
+  - "♟"
+  - "♙"
+  - "♜"
+  - "♖"
+  - "♞"
+  - "♘"
+  - "♝"
+  - "♗"
+  - "♛"
+  - "♕"
+  - "♚"
+  - "♔"
+  - "✄"
+  - "✁"
+  - "✃"
+  - "❥"
+  - "✪"
+  - "☒"
+  - "❅"
+  - "✣"
+  - "✰"
+  - "⚀"
+  - "⚁"
+  - "⚂"
+  - "⚃"
+  - "⚄"
+  - "⚅"
+"竖标":
+  - "︐"
+  - "︑"
+  - "︒"
+  - "︓"
+  - "︔"
+  - "︕"
+  - "︖"
+  - "︵"
+  - "︶"
+  - "︷"
+  - "︸"
+  - "︹"
+  - "︺"
+  - "︿"
+  - "﹀"
+  - "︽"
+  - "︾"
+  - "﹁"
+  - "﹂"
+  - "﹃"
+  - "﹄"
+  - "︻"
+  - "︼"
+  - "︗"
+  - "︘"
+  - "_"
+  - "¯"
+  - "＿"
+  - "￣"
+  - "﹏"
+  - "﹋"
+  - "﹍"
+  - "﹉"
+  - "﹎"
+  - "﹊"
+  - "¦"
+  - "︴"
+  - "¡"
+  - "¿"
+  - "^"
+  - "ˇ"
+  - "¨"
+  - "ˊ"
+"箭头":
+  - "→"
+  - "←"
+  - "↑"
+  - "↓"
+  - "↖"
+  - "↗"
+  - "↙"
+  - "↘"
+  - "↔"
+  - "↕"
+  - "⇞"
+  - "⇟"
+  - "⇆"
+  - "⇅"
+  - "⇔"
+  - "⇕"
+  - "↰"
+  - "↱"
+  - "↲"
+  - "↴"
+  - "↶"
+  - "↷"
+  - "↺"
+  - "↻"
+  - "↜"
+  - "↝"
+  - "↞"
+  - "↟"
+  - "↠"
+  - "↡"
+  - "➺"
+  - "➻"
+  - "➼"
+  - "➳"
+  - "➽"
+  - "➸"
+  - "➹"
+  - "➷"
+  - "⇎"
+  - "➠"
+  - "↣"
+  - "☞"
+  - "☜"
+  - "☟"
+  - "⇦"
+  - "⇧"
+  - "⇨"
+  - "⇩"
+  - "⇪"
+  - "➩"
+  - "➪"
+  - "➫"
+  - "➬"
+  - "➯"
+  - "➱"
+  - "➮"
+  - "➭"
+  - "➠"
+  - "➡"
+  - "➢"
+  - "➣"
+  - "➤"
+  - "➥"
+  - "➦"
+  - "➧"
+  - "➨"
+"英文":
+  - ","
+  - "."
+  - "?"
+  - "!"
+  - ":"
+  - "/"
+  - "@"
+  - "."
+  - "."
+  - "."
+  - "\""
+  - ";"
+  - "'"
+  - "~"
+  - "()"
+  - "<>"
+  - "()"
+  - "[]"
+  - "{}"
+  - "<>"
+  - "*"
+  - "&"
+  - "["
+  - "]"
+  - "\""
+  - "`"
+  - "#"
+  - "%"
+  - "^"
+  - "_"
+  - "+"
+  - ""
+  - "="
+  - "{"
+  - "}"
+  - "|"
+  - "¥"
+  - "£"
+  - "€"
+  - "﹉"
+  - "–"
+  - "."
+  - "."
+  - "´"
+  - "＂"
+  - "＇"
+  - "¢"
+  - "฿"
+"表情":
+  - ":D"
+  - ":)"
+  - ":("
+  - ":P"
+  - ":O"
+  - ";)"
+  - "(⌒▽⌒)"
+  - "(｡◕‿◕｡)"
+  - "(◕‿◕✿)"
+  - "(◠‿◠)"
+  - "(✿◠‿◠)"
+  - "(>‿◠)✌"
+  - "(∩_∩)"
+  - "(｡♥‿♥｡)"
+  - "(●'◡'●)"
+  - "ಥ‿ಥ"
+  - "(✖╭╮✖)"
+  - "(╥_╥)"
+  - "(╯°□°)╯"
+  - "(╯°□°)╯︵"
+  - "┬─┬ノ( º"
+  - "(；一_一)"
+  - "(;)"
+  - "(￣▽￣*)ゞ"
+  - "(＾▽＾)"
+  - "(⊙ω⊙)"
+  - "(°ー°〃)"
+  - "(｡•́︿•̀｡"
+  - "(´･･)"
+  - "(｀_´)ゞ"
+  - "(・∀・)"
+  - "(￣ω￣)"
+  - "(｀・ω・´)"
+  - "(´･ω･)"
+  - "o(≧▽≦)o"
+  - "ヽ(✿ﾟ▽ﾟ)ノ"
+  - "(=^･ω･^=)"
+  - "(◕ᴗ◕✿)"
+  - "(｡♥‿♥｡)"
+  - "(っ˘ω˘ς)"
+  - "╮(╯▽╰)╭"
+  - "╮(╯_╰)╭"
+  - "(ㆆᴗㆆ)"
+  - "(๑•́ ₃ •"
+  - "(´･･`)"
+  - "ᕙ(⇀‸↼‶)ᕗ"
+  - "(｡◕‿◕｡)"
+  - "(●ˇ∀ˇ●)"
+  - "(<<)"
+  - "(>_>)"
+  - "(∪ ω ∪)"
+  - "(￣(oo)￣)ﾉ"
+  - "(○｀（●●）´○)ﾉ"
+  - "＼（＾∀＾）メ（＾∀＾）ノ"
+"角标":
+  - "º"
+  - "⁰"
+  - "¹"
+  - "²"
+  - "³"
+  - "⁴"
+  - "⁵"
+  - "⁶"
+  - "⁷"
+  - "⁸"
+  - "⁹"
+  - "ⁱ"
+  - "⁺"
+  - "⁻"
+  - "⁼"
+  - "⁽"
+  - "⁾"
+  - "ˣ"
+  - "ʸ"
+  - "ⁿ"
+  - "ᶻ"
+  - "ˢ"
+  - "₀"
+  - "₁"
+  - "₂"
+  - "₃"
+  - "₄"
+  - "₅"
+  - "₆"
+  - "₇"
+  - "₈"
+  - "₉"
+  - "₊"
+  - "₋"
+  - "₌"
+  - "₍"
+  - "₎"
+  - "ₐ"
+  - "ₑ"
+  - "ₒ"
+  - "ₓ"
+  - "ᵧ"
+  - "ₔ"
+  - "ᴬ"
+  - "ᴮ"
+  - "ᶜ"
+  - "ᴰ"
+  - "ᴱ"
+  - "ᶠ"
+  - "ᴳ"
+  - "ᴴ"
+  - "ᴵ"
+  - "ᴶ"
+  - "ᴷ"
+  - "ᴸ"
+  - "ᴹ"
+  - "ᴺ"
+  - "ᴼ"
+  - "ᴾ"
+  - "ᶞ"
+  - "ᴿ"
+  - "ᵀ"
+  - "ᵁ"
+  - "ᵛ"
+  - "ᵂ"
+  - "ᵃ"
+  - "ᵇ"
+  - "ᶜ"
+  - "ᵈ"
+  - "ᵉ"
+  - "ᶠ"
+  - "ᵍ"
+  - "ʰ"
+  - "ⁱ"
+  - "ʲ"
+  - "ᵏ"
+  - "ˡ"
+  - "ᵐ"
+  - "ⁿ"
+  - "ᵒ"
+  - "ᵖ"
+  - "ʳ"
+  - "ˢ"
+  - "ᵗ"
+  - "ᵘ"
+  - "ᵛ"
+  - "ʷ"
+  - "ˣ"
+  - "ʸ"
+  - "ᶻ"
+"部首":
+  - "丨"
+  - "亅"
+  - "丿"
+  - "乛"
+  - "一"
+  - "乙"
+  - "乚"
+  - "丶"
+  - "八"
+  - "勹"
+  - "匕"
+  - "冫"
+  - "卜"
+  - "厂"
+  - "刀"
+  - "刂"
+  - "儿"
+  - "二"
+  - "匚"
+  - "阝"
+  - "丷"
+  - "几"
+  - "卩"
+  - "冂"
+  - "力"
+  - "冖"
+  - "凵"
+  - "人"
+  - "亻"
+  - "入"
+  - "十"
+  - "厶"
+  - "亠"
+  - "匸"
+  - "讠"
+  - "廴"
+  - "又"
+  - "艹"
+  - "屮"
+  - "彳"
+  - "巛"
+  - "川"
+  - "辶"
+  - "寸"
+  - "大"
+  - "飞"
+  - "干"
+  - "工"
+  - "弓"
+  - "廾"
+  - "广"
+  - "己"
+  - "彐"
+  - "彑"
+  - "巾"
+  - "口"
+  - "马"
+  - "门"
+  - "宀"
+  - "女"
+  - "犭"
+  - "山"
+  - "彡"
+  - "尸"
+  - "饣"
+  - "士"
+  - "扌"
+  - "氵"
+  - "纟"
+  - "巳"
+  - "土"
+  - "囗"
+  - "兀"
+  - "夕"
+  - "小"
+  - "忄"
+  - "幺"
+  - "弋"
+  - "尢"
+  - "夂"
+  - "子"
+  - "贝"
+  - "比"
+  - "灬"
+  - "长"
+  - "车"
+  - "歹"
+  - "斗"
+  - "厄"
+  - "方"
+  - "风"
+  - "父"
+  - "戈"
+  - "卝"
+  - "户"
+  - "火"
+  - "旡"
+  - "见"
+  - "斤"
+  - "耂"
+  - "毛"
+  - "木"
+  - "肀"
+  - "牛"
+  - "牜"
+  - "爿"
+  - "片"
+  - "攴"
+  - "攵"
+  - "气"
+  - "欠"
+  - "犬"
+  - "日"
+  - "氏"
+  - "礻"
+  - "手"
+  - "殳"
+  - "水"
+  - "瓦"
+  - "尣"
+  - "王"
+  - "韦"
+  - "文"
+  - "毋"
+  - "心"
+  - "牙"
+  - "爻"
+  - "曰"
+  - "月"
+  - "爫"
+  - "支"
+  - "止"
+  - "爪"
+  - "白"
+  - "癶"
+  - "歺"
+  - "甘"
+  - "瓜"
+  - "禾"
+  - "钅"
+  - "立"
+  - "龙"
+  - "矛"
+  - "皿"
+  - "母"
+  - "目"
+  - "疒"
+  - "鸟"
+  - "皮"
+  - "生"
+  - "石"
+  - "矢"
+  - "示"
+  - "罒"
+  - "田"
+  - "玄"
+  - "穴"
+  - "疋"
+  - "业"
+  - "衤"
+  - "用"
+  - "玉"
+  - "耒"
+  - "艸"
+  - "臣"
+  - "虫"
+  - "而"
+  - "耳"
+  - "缶"
+  - "艮"
+  - "虍"
+  - "臼"
+  - "米"
+  - "齐"
+  - "肉"
+  - "色"
+  - "舌"
+  - "覀"
+  - "页"
+  - "先"
+  - "行"
+  - "血"
+  - "羊"
+  - "聿"
+  - "至"
+  - "舟"
+  - "衣"
+  - "竹"
+  - "自"
+  - "羽"
+  - "糸"
+  - "糹"
+  - "貝"
+  - "采"
+  - "镸"
+  - "車"
+  - "辰"
+  - "赤"
+  - "辵"
+  - "豆"
+  - "谷"
+  - "見"
+  - "角"
+  - "克"
+  - "里"
+  - "卤"
+  - "麦"
+  - "身"
+  - "豕"
+  - "辛"
+  - "言"
+  - "邑"
+  - "酉"
+  - "豸"
+  - "走"
+  - "足"
+  - "青"
+  - "靑"
+  - "雨"
+  - "齿"
+  - "長"
+  - "非"
+  - "阜"
+  - "金"
+  - "釒"
+  - "隶"
+  - "門"
+  - "靣"
+  - "飠"
+  - "鱼"
+  - "隹"
+  - "風"
+  - "革"
+  - "骨"
+  - "鬼"
+  - "韭"
+  - "面"
+  - "首"
+  - "韋"
+  - "香"
+  - "頁"
+  - "音"
+  - "髟"
+  - "鬯"
+  - "鬥"
+  - "高"
+  - "鬲"
+  - "馬"
+  - "黄"
+  - "鹵"
+  - "鹿"
+  - "麻"
+  - "麥"
+  - "鳥"
+  - "魚"
+  - "鼎"
+  - "黑"
+  - "黽"
+  - "黍"
+  - "黹"
+  - "鼓"
+  - "鼠"
+  - "鼻"
+  - "齊"
+  - "齒"
+  - "龍"
+  - "龠"
+"音标":
+  - "ɑː"
+  - "ɔ:"
+  - "ɜː"
+  - "i:"
+  - "u:"
+  - "ʌ"
+  - "ɒ"
+  - "ə"
+  - "ɪ"
+  - "ʊ"
+  - "e"
+  - "æ"
+  - "eɪ"
+  - "aɪ"
+  - "ɔɪ"
+  - "ɪə"
+  - "eə"
+  - "ʊə"
+  - "əʊ"
+  - "aʊ"
+  - "p"
+  - "t"
+  - "k"
+  - "f"
+  - "θ"
+  - "s"
+  - "b"
+  - "d"
+  - "g"
+  - "v"
+  - "ð"
+  - "z"
+  - "ʃ"
+  - "h"
+  - "ts"
+  - "tʃ"
+  - "j"
+  - "tr"
+  - "ʒ"
+  - "r"
+  - "dz"
+  - "dʒ"
+  - "dr"
+  - "w"
+  - "m"
+  - "n"
+  - "ŋ"
+  - "l"

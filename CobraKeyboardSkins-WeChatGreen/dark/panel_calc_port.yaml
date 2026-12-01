@@ -1,0 +1,489 @@
+floatKeyboardAlpha: 0.1
+floatKeyboardLockedState: true
+floatTargetScale:
+  x: 0.75
+  "y": 0.6
+floatingButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "ffffff19"
+  insets:
+    bottom: 2
+    left: 2
+    right: 2
+    top: 2
+  normalColor: "3a4f4f"
+floatingButtonLabelStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "7"
+floatingButtonLabelStyle10:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "divide"
+floatingButtonLabelStyle11:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "1"
+floatingButtonLabelStyle12:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "2"
+floatingButtonLabelStyle13:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "3"
+floatingButtonLabelStyle14:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "plus"
+floatingButtonLabelStyle15:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "minus"
+floatingButtonLabelStyle16:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 18
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "AC"
+floatingButtonLabelStyle17:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "0"
+floatingButtonLabelStyle18:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "."
+floatingButtonLabelStyle19:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 18
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "space"
+floatingButtonLabelStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "8"
+floatingButtonLabelStyle20:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "equal"
+floatingButtonLabelStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "9"
+floatingButtonLabelStyle4:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 18
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "exclamationmark"
+floatingButtonLabelStyle5:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 18
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "delete.left"
+floatingButtonLabelStyle6:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "4"
+floatingButtonLabelStyle7:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "5"
+floatingButtonLabelStyle8:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "6"
+floatingButtonLabelStyle9:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "multiply"
+floatingButtonStyle1:
+  action:
+    character: "7"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle1"
+floatingButtonStyle10:
+  action:
+    character: "/"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle10"
+floatingButtonStyle11:
+  action:
+    character: "1"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle11"
+floatingButtonStyle12:
+  action:
+    character: "2"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle12"
+floatingButtonStyle13:
+  action:
+    character: "3"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle13"
+floatingButtonStyle14:
+  action:
+    character: "+"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle14"
+floatingButtonStyle15:
+  action:
+    character: "-"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle15"
+floatingButtonStyle16:
+  action:
+    sendKeys: "cC"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle16"
+floatingButtonStyle17:
+  action:
+    character: "0"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle17"
+floatingButtonStyle18:
+  action:
+    character: "."
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle18"
+floatingButtonStyle19:
+  action: "space"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle19"
+floatingButtonStyle2:
+  action:
+    character: "8"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle2"
+floatingButtonStyle20:
+  action:
+    character: "="
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle20"
+floatingButtonStyle3:
+  action:
+    character: "9"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle3"
+floatingButtonStyle4:
+  action:
+    character: "!"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle4"
+floatingButtonStyle5:
+  action: "backspace"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle5"
+floatingButtonStyle6:
+  action:
+    character: "4"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle6"
+floatingButtonStyle7:
+  action:
+    character: "5"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle7"
+floatingButtonStyle8:
+  action:
+    character: "6"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle8"
+floatingButtonStyle9:
+  action:
+    character: "*"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "floatingButtonBackgroundStyle"
+  foregroundStyle: "floatingButtonLabelStyle9"
+horizontalSymbolsCollectionRow1:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource1"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow2:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource2"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow3:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource3"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsCollectionRow4:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource4"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource1:
+  - action:
+      character: "7"
+    label: "1"
+    styleName: "floatingButtonStyle1"
+  - action:
+      character: "8"
+    label: "2"
+    styleName: "floatingButtonStyle2"
+  - action:
+      character: "9"
+    label: "3"
+    styleName: "floatingButtonStyle3"
+  - action:
+      character: "!"
+    label: "4"
+    styleName: "floatingButtonStyle4"
+  - action: "backspace"
+    label: "5"
+    styleName: "floatingButtonStyle5"
+horizontalSymbolsDataSource2:
+  - action:
+      character: "4"
+    label: "6"
+    styleName: "floatingButtonStyle6"
+  - action:
+      character: "5"
+    label: "7"
+    styleName: "floatingButtonStyle7"
+  - action:
+      character: "6"
+    label: "8"
+    styleName: "floatingButtonStyle8"
+  - action:
+      character: "*"
+    label: "9"
+    styleName: "floatingButtonStyle9"
+  - action:
+      character: "/"
+    label: "10"
+    styleName: "floatingButtonStyle10"
+horizontalSymbolsDataSource3:
+  - action:
+      character: "1"
+    label: "11"
+    styleName: "floatingButtonStyle11"
+  - action:
+      character: "2"
+    label: "12"
+    styleName: "floatingButtonStyle12"
+  - action:
+      character: "3"
+    label: "13"
+    styleName: "floatingButtonStyle13"
+  - action:
+      character: "+"
+    label: "14"
+    styleName: "floatingButtonStyle14"
+  - action:
+      character: "-"
+    label: "15"
+    styleName: "floatingButtonStyle15"
+horizontalSymbolsDataSource4:
+  - action:
+      sendKeys: "cC"
+    label: "16"
+    styleName: "floatingButtonStyle16"
+  - action:
+      character: "0"
+    label: "17"
+    styleName: "floatingButtonStyle17"
+  - action:
+      character: "."
+    label: "18"
+    styleName: "floatingButtonStyle18"
+  - action: "space"
+    label: "19"
+    styleName: "floatingButtonStyle19"
+  - action:
+      character: "="
+    label: "20"
+    styleName: "floatingButtonStyle20"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 16
+  normalColor: "1b2c2d"
+keyboardLayout:
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle1"
+        - Cell: "floatingButtonStyle2"
+        - Cell: "floatingButtonStyle3"
+        - Cell: "floatingButtonStyle4"
+        - Cell: "floatingButtonStyle5"
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle6"
+        - Cell: "floatingButtonStyle7"
+        - Cell: "floatingButtonStyle8"
+        - Cell: "floatingButtonStyle9"
+        - Cell: "floatingButtonStyle10"
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle11"
+        - Cell: "floatingButtonStyle12"
+        - Cell: "floatingButtonStyle13"
+        - Cell: "floatingButtonStyle14"
+        - Cell: "floatingButtonStyle15"
+  - HStack:
+      subviews:
+        - Cell: "floatingButtonStyle16"
+        - Cell: "floatingButtonStyle17"
+        - Cell: "floatingButtonStyle18"
+        - Cell: "floatingButtonStyle19"
+        - Cell: "floatingButtonStyle20"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+  insets:
+    bottom: 6
+    left: 6
+    right: 6
+    top: 6
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87

@@ -1,0 +1,3249 @@
+aButton:
+  action:
+    symbol: "【"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "aButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "aButtonForegroundStyle"
+  hintStyle: "aButtonHintStyle"
+  hintSymbolsStyle: "aButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "aButtonUppercaseStateForegroundStyle"
+aButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+aButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "【"
+aButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "【"
+aButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "aButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+aButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "【"
+aButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "［"
+aButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "["
+aButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "〔"
+aButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "aButtonHintSymbolsSubclassStyle1"
+    - "aButtonHintSymbolsSubclassStyle2"
+    - "aButtonHintSymbolsSubclassStyle3"
+    - "aButtonHintSymbolsSubclassStyle4"
+aButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "【"
+  foregroundStyle:
+    - "aButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+aButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "［"
+  foregroundStyle:
+    - "aButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+aButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "["
+  foregroundStyle:
+    - "aButtonHintSymbolsForegroundStyle3"
+    - "halfStyle"
+aButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "〔"
+  foregroundStyle:
+    - "aButtonHintSymbolsForegroundStyle4"
+    - "fullStyle"
+aButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+alphabeticButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "ffffff19"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  normalColor: "d1d1d165"
+  normalLowerEdgeColor: "00000080"
+bButton:
+  action:
+    symbol: ">"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "bButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "bButtonForegroundStyle"
+  hintStyle: "bButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "bButtonUppercaseStateForegroundStyle"
+bButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+bButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: ">"
+bButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: ">"
+bButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "bButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+bButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+backspaceButton:
+  action: "backspace"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  bounds:
+    alignment: "right"
+    width: "0.13/0.14"
+  foregroundStyle:
+    - "backspaceButtonForegroundStyle"
+  repeatAction: "backspace"
+  size:
+    width:
+      percentage: "0.14"
+  swipeDownAction:
+    shortcut: "#undo"
+  swipeUpAction:
+    shortcutCommand: "#deleteText"
+backspaceButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  highlightSystemImageName: "delete.left.fill"
+  normalColor: "feffff"
+  systemImageName: "delete.left"
+blueButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  normalColor: "23C891"
+  normalLowerEdgeColor: "00000080"
+blueButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "$returnKeyType"
+c2eToggleStyleNotification_cn:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "cnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: false
+c2eToggleStyleNotification_en:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "enStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "ascii_mode"
+  rimeOptionValue: true
+cButton:
+  action:
+    symbol: "」"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "cButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "cButtonForegroundStyle"
+  hintStyle: "cButtonHintStyle"
+  hintSymbolsStyle: "cButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "cButtonUppercaseStateForegroundStyle"
+cButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+cButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "」"
+cButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "」"
+cButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "cButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+cButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "」"
+cButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "』"
+cButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "cButtonHintSymbolsSubclassStyle1"
+    - "cButtonHintSymbolsSubclassStyle2"
+cButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "」"
+  foregroundStyle:
+    - "cButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+cButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "』"
+  foregroundStyle:
+    - "cButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+cButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+candidateContextMenu:
+  - action:
+      sendKeys: "Control+Shift+dollar"
+    name: "s2t"
+candidateStateButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "candidateStateButtonForegroundStyle"
+  size:
+    width: 45
+candidateStateButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+  normalColor: "fefefe01"
+candidateStateButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "chevron.down"
+candidateStateButtonSeparatorForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: -0.01
+    "y": 0.56
+  fontSize: 33
+  fontWeight: "ultraLight"
+  highlightColor: "fefefe66"
+  normalColor: "fefefe66"
+  systemImageName: "poweron"
+cnStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "中"
+dButton:
+  action:
+    symbol: "｛"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "dButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "dButtonForegroundStyle"
+  hintStyle: "dButtonHintStyle"
+  hintSymbolsStyle: "dButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "dButtonUppercaseStateForegroundStyle"
+dButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+dButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "｛"
+dButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "｛"
+dButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "dButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+dButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "｛"
+dButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "{"
+dButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "dButtonHintSymbolsSubclassStyle1"
+    - "dButtonHintSymbolsSubclassStyle2"
+dButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "｛"
+  foregroundStyle:
+    - "dButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+dButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "{"
+  foregroundStyle:
+    - "dButtonHintSymbolsForegroundStyle2"
+    - "halfStyle"
+dButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+dismissKeyboardButton:
+  action: "dismissKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "dismissKeyboardButtonForegroundStyle"
+  size:
+    width: "1/8"
+dismissKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "chevron.down"
+eButton:
+  action:
+    symbol: "～"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "eButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "eButtonForegroundStyle"
+  hintStyle: "eButtonHintStyle"
+  hintSymbolsStyle: "eButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "eButtonUppercaseStateForegroundStyle"
+eButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+eButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "～"
+eButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "～"
+eButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "eButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+eButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "～"
+eButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "~"
+eButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "—"
+eButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 42
+    width: 42
+  symbolStyles:
+    - "eButtonHintSymbolsSubclassStyle1"
+    - "eButtonHintSymbolsSubclassStyle2"
+    - "eButtonHintSymbolsSubclassStyle3"
+eButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "～"
+  foregroundStyle:
+    - "eButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+eButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "~"
+  foregroundStyle:
+    - "eButtonHintSymbolsForegroundStyle2"
+    - "halfStyle"
+eButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "—"
+  foregroundStyle:
+    - "eButtonHintSymbolsForegroundStyle3"
+    - "fullStyle"
+eButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+enStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "英"
+enterButton:
+  action: "enter"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonBackgroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 0
+        - 2
+        - 3
+        - 5
+        - 6
+        - 8
+        - 11
+      styleName: "systemButtonForegroundStyle"
+    - conditionKey: "$returnKeyType"
+      conditionValue:
+        - 1
+        - 4
+        - 7
+        - 9
+        - 10
+      styleName: "blueButtonForegroundStyle"
+  notification: "enterPreeditStateStyleNotification"
+  size:
+    width:
+      percentage: "0.215"
+enterPreeditStateStyleNotification:
+  backgroundStyle: "blueButtonBackgroundStyle"
+  foregroundStyle: "blueButtonForegroundStyle"
+  notificationType: "preeditChanged"
+fButton:
+  action:
+    symbol: "｝"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "fButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "fButtonForegroundStyle"
+  hintStyle: "fButtonHintStyle"
+  hintSymbolsStyle: "fButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "fButtonUppercaseStateForegroundStyle"
+fButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+fButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "｝"
+fButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "｝"
+fButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "fButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+fButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "｝"
+fButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "}"
+fButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "fButtonHintSymbolsSubclassStyle1"
+    - "fButtonHintSymbolsSubclassStyle2"
+fButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "｝"
+  foregroundStyle:
+    - "fButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+fButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "}"
+  foregroundStyle:
+    - "fButtonHintSymbolsForegroundStyle2"
+    - "halfStyle"
+fButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+fullStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.78
+    "y": 0.2
+  fontSize: 8
+  fontWeight: "light"
+  highlightColor: "feffff"
+  normalColor: "fefefe66"
+  text: "全"
+fun_LButton:
+  action:
+    keyboardType: "emojis"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  foregroundStyle:
+    - "fun_LButtonForegroundStyle"
+  size:
+    width:
+      percentage: "0.1"
+fun_LButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  highlightSystemImageName: "smiley.fill"
+  normalColor: "feffff"
+  systemImageName: "smiley"
+gButton:
+  action:
+    symbol: "《"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "gButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "gButtonForegroundStyle"
+  hintStyle: "gButtonHintStyle"
+  hintSymbolsStyle: "gButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "gButtonUppercaseStateForegroundStyle"
+gButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+gButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "《"
+gButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "《"
+gButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "gButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+gButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "《"
+gButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "〈"
+gButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "<"
+gButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＜"
+gButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "gButtonHintSymbolsSubclassStyle1"
+    - "gButtonHintSymbolsSubclassStyle2"
+    - "gButtonHintSymbolsSubclassStyle3"
+    - "gButtonHintSymbolsSubclassStyle4"
+gButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "《"
+  foregroundStyle:
+    - "gButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+gButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "〈"
+  foregroundStyle:
+    - "gButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+gButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "<"
+  foregroundStyle:
+    - "gButtonHintSymbolsForegroundStyle3"
+    - "halfStyle"
+gButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "＜"
+  foregroundStyle:
+    - "gButtonHintSymbolsForegroundStyle4"
+    - "fullStyle"
+gButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+hButton:
+  action:
+    symbol: "》"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "hButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "hButtonForegroundStyle"
+  hintStyle: "hButtonHintStyle"
+  hintSymbolsStyle: "hButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "hButtonUppercaseStateForegroundStyle"
+hButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+hButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "》"
+hButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "》"
+hButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "hButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+hButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＞"
+hButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: ">"
+hButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "〉"
+hButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "》"
+hButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 3
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "hButtonHintSymbolsSubclassStyle1"
+    - "hButtonHintSymbolsSubclassStyle2"
+    - "hButtonHintSymbolsSubclassStyle3"
+    - "hButtonHintSymbolsSubclassStyle4"
+hButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "＞"
+  foregroundStyle:
+    - "hButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+hButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: ">"
+  foregroundStyle:
+    - "hButtonHintSymbolsForegroundStyle2"
+    - "halfStyle"
+hButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "〉"
+  foregroundStyle:
+    - "hButtonHintSymbolsForegroundStyle3"
+    - "fullStyle"
+hButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "》"
+  foregroundStyle:
+    - "hButtonHintSymbolsForegroundStyle4"
+    - "fullStyle"
+hButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+halfStyle:
+  buttonStyleType: "text"
+  center:
+    x: 0.78
+    "y": 0.2
+  fontSize: 8
+  fontWeight: "light"
+  highlightColor: "feffff"
+  normalColor: "fefefe66"
+  text: "半"
+hintBackgroundStyle:
+  buttonStyleType: "fileImage"
+  contentMode: "scaleAspectFill"
+  insets: {}
+  normalImage:
+    file: "hint"
+    image: "IMG1"
+hintSymbolsBackgroundStyle:
+  buttonStyleType: "fileImage"
+  insets: {}
+  normalImage:
+    file: "hold"
+    image: "IMG1"
+hintSymbolsSelectedBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "23c891"
+  insets:
+    bottom: 3
+    left: 3
+    right: 3
+    top: 3
+horizontalCandidateCellStyle:
+  commentColor: "cfcfcf"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "d1d1d165"
+  indexColor: "5c5c5c"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 1
+    left: 0
+    right: 0
+    top: 2
+  preferredBackgroundColor: "d1d1d165"
+  preferredCommentColor: "dfdfdf"
+  preferredIndexColor: "dfdfdfff"
+  preferredTextColor: "00E582ff"
+  textColor: "dfdfdf"
+  textFontSize: 20
+  textFontWeight: "regular"
+horizontalCandidatesCollection:
+  candidateStyle: "horizontalCandidateCellStyle"
+  insets:
+    bottom: 0
+    left: 2
+    right: 2
+    top: 6
+  interCellSpacing: 6
+  maxColumns: 8
+  size:
+    width: "available"
+  type: "horizontalCandidates"
+horizontalCandidatesLayout:
+  - HStack:
+      subviews:
+        - Cell: "horizontalCandidatesCollection"
+        - Cell: "candidateStateButton"
+horizontalCandidatesStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+horizontalPlaceholderButton:
+  action: "none"
+  size:
+    width: "1/8"
+horizontalSymbolsCollection:
+  animation:
+    - "scaleAnimation"
+  contentRightToLeft: false
+  dataSource: "horizontalSymbolsDataSource"
+  insets:
+    left: 1
+    right: 1
+  maxColumns: 5
+  size:
+    width: "available"
+  type: "horizontalSymbols"
+horizontalSymbolsDataSource:
+  - action:
+      floatKeyboardType: "panel_app"
+    label: "3"
+    styleName: "toolbarButtonStyle3"
+  - action:
+      shortcutCommand: "#showPhraseView"
+    label: "4"
+    styleName: "toolbarButtonStyle4"
+  - action:
+      shortcutCommand: "#showPasteboardView"
+    label: "5"
+    styleName: "toolbarButtonStyle5"
+  - action:
+      shortcutCommand: "#toggleScriptView"
+    label: "6"
+    styleName: "toolbarButtonStyle6"
+  - action:
+      keyboardType: "emojis"
+    label: "7"
+    styleName: "toolbarButtonStyle7"
+  - action:
+      keyboardType: "symbolic"
+    label: "8"
+    styleName: "toolbarButtonStyle8"
+  - action:
+      rimeOption: "prediction"
+    label: "9"
+    styleName: "toolbarButtonStyle9"
+  - action:
+      shortcutCommand: "#右手模式"
+    label: "10"
+    styleName: "toolbarButtonStyle10"
+  - action:
+      shortcutCommand: "#左手模式"
+    label: "11"
+    styleName: "toolbarButtonStyle11"
+  - action:
+      shortcutCommand: "#keyboardPerformance"
+    label: "12"
+    styleName: "toolbarButtonStyle12"
+  - action:
+      shortcutCommand: "#toggleCommandView"
+    label: "13"
+    styleName: "toolbarButtonStyle13"
+  - action:
+      shortcutCommand: "#RimeSwitcher"
+    label: "14"
+    styleName: "toolbarButtonStyle14"
+  - action:
+      shortcutCommand: "#简繁切换"
+    label: "15"
+    styleName: "toolbarButtonStyle15"
+  - action:
+      shortcutCommand: "#中英切换"
+    label: "16"
+    styleName: "toolbarButtonStyle16"
+iButton:
+  action:
+    symbol: "×"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "iButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "iButtonForegroundStyle"
+  hintStyle: "iButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "iButtonUppercaseStateForegroundStyle"
+iButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+iButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "×"
+iButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "×"
+iButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "iButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+iButtonHintSymbolsStyle:
+  size:
+    height: 42
+    width: 42
+iButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+jButton:
+  action:
+    symbol: "#"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "jButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "jButtonForegroundStyle"
+  hintStyle: "jButtonHintStyle"
+  hintSymbolsStyle: "jButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "jButtonUppercaseStateForegroundStyle"
+jButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+jButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "#"
+jButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "#"
+jButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "jButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+jButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＃"
+jButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "#"
+jButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 1
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "jButtonHintSymbolsSubclassStyle1"
+    - "jButtonHintSymbolsSubclassStyle2"
+jButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "＃"
+  foregroundStyle:
+    - "jButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+jButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "#"
+  foregroundStyle:
+    - "jButtonHintSymbolsForegroundStyle2"
+    - "halfStyle"
+jButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+kButton:
+  action:
+    symbol: "$"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "kButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "kButtonForegroundStyle"
+  hintStyle: "kButtonHintStyle"
+  hintSymbolsStyle: "kButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "kButtonUppercaseStateForegroundStyle"
+kButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+kButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "$"
+kButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "$"
+kButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "kButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+kButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "¢"
+kButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "฿"
+kButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "€"
+kButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "£"
+kButtonHintSymbolsForegroundStyle5:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "¥"
+kButtonHintSymbolsForegroundStyle6:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "$"
+kButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 5
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "kButtonHintSymbolsSubclassStyle1"
+    - "kButtonHintSymbolsSubclassStyle2"
+    - "kButtonHintSymbolsSubclassStyle3"
+    - "kButtonHintSymbolsSubclassStyle4"
+    - "kButtonHintSymbolsSubclassStyle5"
+    - "kButtonHintSymbolsSubclassStyle6"
+kButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "¢"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle1"
+kButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "฿"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle2"
+kButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "€"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle3"
+kButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "£"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle4"
+kButtonHintSymbolsSubclassStyle5:
+  action:
+    symbol: "¥"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle5"
+kButtonHintSymbolsSubclassStyle6:
+  action:
+    symbol: "$"
+  foregroundStyle:
+    - "kButtonHintSymbolsForegroundStyle6"
+    - "halfStyle"
+kButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+keyboardBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+keyboardHeight: "25.59vh"
+keyboardLayout:
+  - HStack:
+      subviews:
+        - Cell: "qButton"
+        - Cell: "wButton"
+        - Cell: "eButton"
+        - Cell: "rButton"
+        - Cell: "tButton"
+        - Cell: "yButton"
+        - Cell: "uButton"
+        - Cell: "iButton"
+        - Cell: "oButton"
+        - Cell: "pButton"
+  - HStack:
+      subviews:
+        - Cell: "aButton"
+        - Cell: "sButton"
+        - Cell: "dButton"
+        - Cell: "fButton"
+        - Cell: "gButton"
+        - Cell: "hButton"
+        - Cell: "jButton"
+        - Cell: "kButton"
+        - Cell: "lButton"
+        - Cell: "zButton"
+  - HStack:
+      subviews:
+        - Cell: "shiftButton"
+        - Cell: "xButton"
+        - Cell: "cButton"
+        - Cell: "vButton"
+        - Cell: "bButton"
+        - Cell: "nButton"
+        - Cell: "mButton"
+        - Cell: "backspaceButton"
+  - HStack:
+      subviews:
+        - Cell: "ottButton"
+        - Cell: "fun_LButton"
+        - Cell: "toggle_LButton"
+        - Cell: "spaceButton"
+        - Cell: "toggle_RButton"
+        - Cell: "enterButton"
+keyboardStyle:
+  backgroundStyle: "keyboardBackgroundStyle"
+lButton:
+  action:
+    symbol: "&"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "lButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "lButtonForegroundStyle"
+  hintStyle: "lButtonHintStyle"
+  hintSymbolsStyle: "lButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "lButtonUppercaseStateForegroundStyle"
+lButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+lButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "&"
+lButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "&"
+lButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "lButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+lButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "§"
+lButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＆"
+lButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "&"
+lButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 2
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "lButtonHintSymbolsSubclassStyle1"
+    - "lButtonHintSymbolsSubclassStyle2"
+    - "lButtonHintSymbolsSubclassStyle3"
+lButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "§"
+  foregroundStyle:
+    - "lButtonHintSymbolsForegroundStyle1"
+    - "halfStyle"
+lButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "＆"
+  foregroundStyle:
+    - "lButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+lButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "&"
+  foregroundStyle:
+    - "lButtonHintSymbolsForegroundStyle3"
+    - "halfStyle"
+lButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+mButton:
+  action:
+    symbol: "*"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "mButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "mButtonForegroundStyle"
+  hintStyle: "mButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "mButtonUppercaseStateForegroundStyle"
+mButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+mButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "*"
+mButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "*"
+mButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "mButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+mButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+nButton:
+  action:
+    symbol: "^"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "nButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "nButtonForegroundStyle"
+  hintStyle: "nButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "nButtonUppercaseStateForegroundStyle"
+nButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+nButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "^"
+nButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "^"
+nButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "nButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+nButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+oButton:
+  action:
+    symbol: "÷"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "oButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "oButtonForegroundStyle"
+  hintStyle: "oButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "oButtonUppercaseStateForegroundStyle"
+oButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+oButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "÷"
+oButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "÷"
+oButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "oButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+oButtonHintSymbolsStyle:
+  size:
+    height: 42
+    width: 42
+oButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+ottButton:
+  action: "returnPrimaryKeyboard"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "ottButtonBackgroundStyle"
+  foregroundStyle:
+    - "ottButtonForegroundStyle"
+  size:
+    width:
+      percentage: "0.15"
+ottButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  normalColor: "23C891"
+  normalLowerEdgeColor: "00000080"
+ottButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "arrow.left"
+pButton:
+  action:
+    symbol: "="
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "pButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "pButtonForegroundStyle"
+  hintStyle: "pButtonHintStyle"
+  hintSymbolsStyle: "pButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "pButtonUppercaseStateForegroundStyle"
+pButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+pButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "="
+pButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "="
+pButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "pButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+pButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "≈"
+pButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "≠"
+pButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＝"
+pButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "="
+pButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 3
+  size:
+    height: 42
+    width: 42
+  symbolStyles:
+    - "pButtonHintSymbolsSubclassStyle1"
+    - "pButtonHintSymbolsSubclassStyle2"
+    - "pButtonHintSymbolsSubclassStyle3"
+    - "pButtonHintSymbolsSubclassStyle4"
+pButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "≈"
+  foregroundStyle:
+    - "pButtonHintSymbolsForegroundStyle1"
+pButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "≠"
+  foregroundStyle:
+    - "pButtonHintSymbolsForegroundStyle2"
+pButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "＝"
+  foregroundStyle:
+    - "pButtonHintSymbolsForegroundStyle3"
+    - "fullStyle"
+pButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "="
+  foregroundStyle:
+    - "pButtonHintSymbolsForegroundStyle4"
+    - "halfStyle"
+pButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+predOffStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pencil.slash"
+predOnStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pencil.line"
+predictCloseButton:
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "candidateStateButtonSeparatorForegroundStyle"
+    - "predictCloseButtonForegroundStyle"
+predictCloseButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    x: 0.5
+    "y": 0.56
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "xmark"
+predictionToggleStyleNotification_off:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOffStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: false
+predictionToggleStyleNotification_on:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "predOnStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "prediction"
+  rimeOptionValue: true
+preeditBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+preeditForegroundStyle:
+  buttonStyleType: "text"
+  fontSize: 13
+  normalColor: "feffff"
+preeditHeight: "1.78vh"
+preeditStyle:
+  backgroundStyle: "preeditBackgroundStyle"
+  foregroundStyle: "preeditForegroundStyle"
+  insets:
+    left: 6
+primaryButton:
+  action:
+    floatKeyboardType: "panel_menu"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "primaryButtonForegroundStyle"
+  size:
+    width: "1/8"
+primaryButtonForegroundStyle:
+  buttonStyleType: "fileImage"
+  center:
+    "y": 0.48
+  highlightImage:
+    file: "logo"
+    image: "IMG1"
+  insets:
+    bottom: 3
+    left: 5
+    right: 5
+    top: 3
+  normalImage:
+    file: "logo"
+    image: "IMG1"
+qButton:
+  action:
+    symbol: "_"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "qButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "qButtonForegroundStyle"
+  hintStyle: "qButtonHintStyle"
+  hintSymbolsStyle: "qButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "qButtonUppercaseStateForegroundStyle"
+qButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+qButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "_"
+qButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "_"
+qButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "qButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+qButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "_"
+qButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "＿"
+qButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 42
+    width: 42
+  symbolStyles:
+    - "qButtonHintSymbolsSubclassStyle1"
+    - "qButtonHintSymbolsSubclassStyle2"
+qButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "_"
+  foregroundStyle:
+    - "qButtonHintSymbolsForegroundStyle1"
+    - "halfStyle"
+qButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "＿"
+  foregroundStyle:
+    - "qButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+qButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+rButton:
+  action:
+    symbol: "|"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "rButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "rButtonForegroundStyle"
+  hintStyle: "rButtonHintStyle"
+  hintSymbolsStyle: "rButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "rButtonUppercaseStateForegroundStyle"
+rButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+rButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "|"
+rButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "|"
+rButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "rButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+rButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "|"
+rButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "｜"
+rButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 42
+    width: 42
+  symbolStyles:
+    - "rButtonHintSymbolsSubclassStyle1"
+    - "rButtonHintSymbolsSubclassStyle2"
+rButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "|"
+  foregroundStyle:
+    - "rButtonHintSymbolsForegroundStyle1"
+    - "halfStyle"
+rButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "｜"
+  foregroundStyle:
+    - "rButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+rButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+returnPrimaryKeyboardButton:
+  action:
+    shortcut: "#candidatesBarStateToggle"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "candidateStateButtonBackgroundStyle"
+  foregroundStyle:
+    - "returnPrimaryKeyboardButtonForegroundStyle"
+  size:
+    height: 45
+returnPrimaryKeyboardButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 18
+  fontWeight: "regular"
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "chevron.up"
+s2tToggleStyleNotification_simp:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "simpStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: false
+s2tToggleStyleNotification_tran:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle: "tranStyle"
+  notificationType: "rime"
+  rimeNotificationType: "optionChanged"
+  rimeOptionName: "traditionalization"
+  rimeOptionValue: true
+sButton:
+  action:
+    symbol: "】"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "sButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "sButtonForegroundStyle"
+  hintStyle: "sButtonHintStyle"
+  hintSymbolsStyle: "sButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "sButtonUppercaseStateForegroundStyle"
+sButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+sButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "】"
+sButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "】"
+sButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "sButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+sButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "】"
+sButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "］"
+sButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "]"
+sButtonHintSymbolsForegroundStyle4:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "〕"
+sButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "sButtonHintSymbolsSubclassStyle1"
+    - "sButtonHintSymbolsSubclassStyle2"
+    - "sButtonHintSymbolsSubclassStyle3"
+    - "sButtonHintSymbolsSubclassStyle4"
+sButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "】"
+  foregroundStyle:
+    - "sButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+sButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "］"
+  foregroundStyle:
+    - "sButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+sButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "]"
+  foregroundStyle:
+    - "sButtonHintSymbolsForegroundStyle3"
+    - "halfStyle"
+sButtonHintSymbolsSubclassStyle4:
+  action:
+    symbol: "〕"
+  foregroundStyle:
+    - "sButtonHintSymbolsForegroundStyle4"
+    - "fullStyle"
+sButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+scaleAnimation:
+  animationType: "scale"
+  isAutoReverse: true
+  pressDuration: 40
+  releaseDuration: 80
+  scale: 0.87
+shiftButton:
+  action:
+    keyboardType: "numeric_26"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "systemButtonBackgroundStyle"
+  bounds:
+    alignment: "left"
+    width: "0.13/0.14"
+  foregroundStyle:
+    - "shiftButtonForegroundStyle"
+  size:
+    width:
+      percentage: "0.14"
+shiftButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "textformat.123"
+simpStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "简"
+spaceButton:
+  action: "space"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "spaceButtonForegroundStyle"
+  size:
+    width: "available"
+spaceButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: " "
+systemButtonBackgroundStyle:
+  buttonStyleType: "geometry"
+  cornerRadius: 7
+  highlightColor: "d1d1d165"
+  highlightLowerEdgeColor: "00000080"
+  insets:
+    bottom: 5
+    left: 3
+    right: 3
+    top: 7
+  normalColor: "ffffff19"
+  normalLowerEdgeColor: "00000080"
+systemButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "$returnKeyType"
+tButton:
+  action:
+    symbol: "%"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "tButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "tButtonForegroundStyle"
+  hintStyle: "tButtonHintStyle"
+  hintSymbolsStyle: "tButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "tButtonUppercaseStateForegroundStyle"
+tButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+tButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "%"
+tButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "%"
+tButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "tButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+tButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "%"
+tButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "％"
+tButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "‰"
+tButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 42
+    width: 42
+  symbolStyles:
+    - "tButtonHintSymbolsSubclassStyle1"
+    - "tButtonHintSymbolsSubclassStyle2"
+    - "tButtonHintSymbolsSubclassStyle3"
+tButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "%"
+  foregroundStyle:
+    - "tButtonHintSymbolsForegroundStyle1"
+    - "halfStyle"
+tButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "％"
+  foregroundStyle:
+    - "tButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+tButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "‰"
+  foregroundStyle:
+    - "tButtonHintSymbolsForegroundStyle3"
+tButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+toggle_LButton:
+  action:
+    keyboardType: "symbolic"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "toggle_LButtonForegroundStyle"
+  size:
+    width:
+      percentage: "0.1"
+toggle_LButtonForegroundStyle:
+  buttonStyleType: "systemImage"
+  center:
+    "y": 0.5
+  fontSize: 16
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  systemImageName: "plus.forwardslash.minus"
+toggle_RButton:
+  action:
+    shortcutCommand: "#换行"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  foregroundStyle:
+    - "toggle_RButtonForegroundStyle"
+  size:
+    width:
+      percentage: "0.12"
+toggle_RButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 14
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "换行"
+toolbarBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+toolbarButtonForegroundStyle10:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "keyboard.onehanded.right"
+toolbarButtonForegroundStyle11:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "keyboard.onehanded.left"
+toolbarButtonForegroundStyle12:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "speedometer"
+toolbarButtonForegroundStyle13:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "terminal"
+toolbarButtonForegroundStyle14:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "switch.2"
+toolbarButtonForegroundStyle3:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "link"
+toolbarButtonForegroundStyle4:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  highlightSystemImageName: "cube.fill"
+  normalColor: "D2D2D2CC"
+  systemImageName: "cube"
+toolbarButtonForegroundStyle5:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "clipboard"
+toolbarButtonForegroundStyle6:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "function"
+toolbarButtonForegroundStyle7:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  highlightSystemImageName: "pawprint.fill"
+  normalColor: "D2D2D2CC"
+  systemImageName: "pawprint"
+toolbarButtonForegroundStyle8:
+  buttonStyleType: "systemImage"
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  systemImageName: "plus.forwardslash.minus"
+toolbarButtonRealBackgroundStyle:
+  buttonStyleType: "systemImage"
+  fontSize: 45
+  highlightColor: "d1d1d165"
+  normalColor: "ffffff33"
+  systemImageName: "circlebadge.fill"
+toolbarButtonStyle10:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle10"
+toolbarButtonStyle11:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle11"
+toolbarButtonStyle12:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle12"
+toolbarButtonStyle13:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle13"
+toolbarButtonStyle14:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle14"
+toolbarButtonStyle15:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$traditionalization"
+      conditionValue: true
+      styleName:
+        - "tranStyle"
+    - conditionKey: "rime$traditionalization"
+      conditionValue: false
+      styleName:
+        - "simpStyle"
+  notification:
+    - "s2tToggleStyleNotification_simp"
+    - "s2tToggleStyleNotification_tran"
+toolbarButtonStyle16:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: true
+      styleName:
+        - "enStyle"
+    - conditionKey: "rime$ascii_mode"
+      conditionValue: false
+      styleName:
+        - "cnStyle"
+  notification:
+    - "c2eToggleStyleNotification_cn"
+    - "c2eToggleStyleNotification_en"
+toolbarButtonStyle3:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle3"
+toolbarButtonStyle4:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle4"
+toolbarButtonStyle5:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle5"
+toolbarButtonStyle6:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle6"
+toolbarButtonStyle7:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle7"
+toolbarButtonStyle8:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - "toolbarButtonForegroundStyle8"
+toolbarButtonStyle9:
+  backgroundStyle: "toolbarButtonRealBackgroundStyle"
+  foregroundStyle:
+    - conditionKey: "rime$prediction"
+      conditionValue: false
+      styleName:
+        - "predOffStyle"
+    - conditionKey: "rime$prediction"
+      conditionValue: true
+      styleName:
+        - "predOnStyle"
+  notification:
+    - "predictionToggleStyleNotification_on"
+    - "predictionToggleStyleNotification_off"
+toolbarHeight: "5.33vh"
+toolbarLayout:
+  - HStack:
+      subviews:
+        - Cell: "primaryButton"
+        - Cell: "horizontalPlaceholderButton"
+        - Cell: "horizontalSymbolsCollection"
+        - Cell: "dismissKeyboardButton"
+toolbarStyle:
+  backgroundStyle: "toolbarBackgroundStyle"
+tranStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.48
+  fontSize: 16.5
+  fontWeight: "medium"
+  highlightColor: "00E582"
+  normalColor: "D2D2D2CC"
+  text: "繁"
+uButton:
+  action:
+    symbol: "-"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "uButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "uButtonForegroundStyle"
+  hintStyle: "uButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "uButtonUppercaseStateForegroundStyle"
+uButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+uButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "-"
+uButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "-"
+uButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "uButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+uButtonHintSymbolsStyle:
+  size:
+    height: 42
+    width: 42
+uButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+vButton:
+  action:
+    symbol: "<"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "vButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "vButtonForegroundStyle"
+  hintStyle: "vButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "vButtonUppercaseStateForegroundStyle"
+vButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+vButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "<"
+vButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "<"
+vButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "vButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+vButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+verticalCandidateBackgroundStyle:
+  buttonStyleType: "geometry"
+  normalColor: "2d2c3101"
+verticalCandidateCellStyle:
+  commentColor: "cfcfcf"
+  commentFontSize: 16
+  commentFontWeight: "light"
+  highlightBackgroundColor: "d1d1d165"
+  indexColor: "5c5c5c"
+  indexFontSize: 16
+  indexFontWeight: "light"
+  insets:
+    bottom: 6
+    left: 3
+    right: 3
+    top: 6
+  preferredBackgroundColor: "00000000"
+  preferredCommentColor: "dfdfdf"
+  preferredIndexColor: "dfdfdfff"
+  preferredTextColor: "00E582ff"
+  textColor: "dfdfdf"
+  textFontSize: 20
+  textFontWeight: "regular"
+verticalCandidatesCollection:
+  candidateStyle: "verticalCandidateCellStyle"
+  maxColumns: 6
+  maxRows: 5
+  separatorColor: "383838"
+  size:
+    width: "available"
+  type: "verticalCandidates"
+verticalCandidatesLayout:
+  - VStack:
+      subviews:
+        - Cell: "verticalCandidatesCollection"
+  - VStack:
+      style: "verticalLastColStyle"
+      subviews:
+        - Cell: "returnPrimaryKeyboardButton"
+        - Cell: "verticalPlaceholderButton1"
+        - Cell: "verticalPlaceholderButton2"
+verticalCandidatesStyle:
+  backgroundStyle: "verticalCandidateBackgroundStyle"
+verticalLastColStyle:
+  size:
+    width: 45
+verticalPlaceholderButton1:
+  action:
+    shortcut: "#verticalCandidatesPageUp"
+  size:
+    height: "available"
+verticalPlaceholderButton2:
+  action:
+    shortcut: "#verticalCandidatesPageDown"
+  size:
+    height: "available"
+wButton:
+  action:
+    symbol: "—"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "wButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "wButtonForegroundStyle"
+  hintStyle: "wButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "wButtonUppercaseStateForegroundStyle"
+wButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+wButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "—"
+wButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "—"
+wButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "wButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+wButtonHintSymbolsStyle:
+  size:
+    height: 42
+    width: 42
+wButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+xButton:
+  action:
+    symbol: "「"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "xButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "xButtonForegroundStyle"
+  hintStyle: "xButtonHintStyle"
+  hintSymbolsStyle: "xButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "xButtonUppercaseStateForegroundStyle"
+xButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+xButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "「"
+xButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "「"
+xButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "xButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+xButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "「"
+xButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "『"
+xButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 0
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "xButtonHintSymbolsSubclassStyle1"
+    - "xButtonHintSymbolsSubclassStyle2"
+xButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "「"
+  foregroundStyle:
+    - "xButtonHintSymbolsForegroundStyle1"
+    - "fullStyle"
+xButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "『"
+  foregroundStyle:
+    - "xButtonHintSymbolsForegroundStyle2"
+    - "fullStyle"
+xButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+yButton:
+  action:
+    symbol: "+"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "yButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "yButtonForegroundStyle"
+  hintStyle: "yButtonHintStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "yButtonUppercaseStateForegroundStyle"
+yButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+yButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "+"
+yButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "+"
+yButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "yButtonHintForegroundStyle"
+  size:
+    height: 42
+    width: 42
+yButtonHintSymbolsStyle:
+  size:
+    height: 42
+    width: 42
+yButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+zButton:
+  action:
+    symbol: "·"
+  animation:
+    - "scaleAnimation"
+  backgroundStyle: "alphabeticButtonBackgroundStyle"
+  capsLockedStateForegroundStyle:
+    - "zButtonCapsLockedStateForegroundStyle"
+  foregroundStyle:
+    - "zButtonForegroundStyle"
+  hintStyle: "zButtonHintStyle"
+  hintSymbolsStyle: "zButtonHintSymbolsStyle"
+  size:
+    width: "available"
+  uppercasedStateForegroundStyle:
+    - "zButtonUppercaseStateForegroundStyle"
+zButtonCapsLockedStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
+zButtonForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 20
+  highlightColor: "feffff"
+  normalColor: "feffff"
+  text: "·"
+zButtonHintForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.38
+  fontSize: 20
+  normalColor: "ffffff"
+  text: "·"
+zButtonHintStyle:
+  backgroundStyle: "hintBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  foregroundStyle:
+    - "zButtonHintForegroundStyle"
+  size:
+    height: 48
+    width: 48
+zButtonHintSymbolsForegroundStyle1:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "°"
+zButtonHintSymbolsForegroundStyle2:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "•"
+zButtonHintSymbolsForegroundStyle3:
+  buttonStyleType: "text"
+  center:
+    "y": 0.5
+  fontSize: 14
+  highlightColor: "ffffff"
+  normalColor: "feffff"
+  text: "·"
+zButtonHintSymbolsStyle:
+  backgroundStyle: "hintSymbolsBackgroundStyle"
+  checkIfOverflowsParentHeight: true
+  insets: {}
+  selectedBackgroundStyle: "hintSymbolsSelectedBackgroundStyle"
+  selectedIndex: 2
+  size:
+    height: 48
+    width: 40
+  symbolStyles:
+    - "zButtonHintSymbolsSubclassStyle1"
+    - "zButtonHintSymbolsSubclassStyle2"
+    - "zButtonHintSymbolsSubclassStyle3"
+zButtonHintSymbolsSubclassStyle1:
+  action:
+    symbol: "°"
+  foregroundStyle:
+    - "zButtonHintSymbolsForegroundStyle1"
+zButtonHintSymbolsSubclassStyle2:
+  action:
+    symbol: "•"
+  foregroundStyle:
+    - "zButtonHintSymbolsForegroundStyle2"
+zButtonHintSymbolsSubclassStyle3:
+  action:
+    symbol: "·"
+  foregroundStyle:
+    - "zButtonHintSymbolsForegroundStyle3"
+    - "halfStyle"
+zButtonUppercaseStateForegroundStyle:
+  buttonStyleType: "text"
+  center:
+    "y": 0.52
+  fontSize: 21
+  highlightColor: "feffff"
+  normalColor: "feffff"
