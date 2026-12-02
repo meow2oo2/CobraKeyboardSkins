@@ -37,8 +37,8 @@ local table = {
         // "一级纵向分类列表选中内距": { top: 8, bottom: 0, left: 3, right: 3 },
         // "二级纵向分类列表选中内距": { top: 8, bottom: 0, left: 3, right: 3 },
 
-        "浮动键盘区内距": { top: 10, bottom: 25, left: 10, right: 10 },
-        "浮动键盘按键背景内距": { top: 10, bottom: 10, left: 10, right: 10 },
+        "浮动键盘区内距": { top: 0, bottom: 25, left: 0, right: 0 },
+        "浮动键盘按键背景内距": { top: 12, bottom: 10, left: 12, right: 12 },
 
       },
       landscape: self.portrait{

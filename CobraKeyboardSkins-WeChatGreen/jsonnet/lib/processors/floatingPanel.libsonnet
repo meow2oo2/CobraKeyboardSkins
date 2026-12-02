@@ -107,7 +107,7 @@ function(app, device, orientation, theme, params=[], row= 2, col= 4, landMaxCols
       }
     }, theme)
     )
-  };
+  } + ( if app== "cskin" then Imports.getHeight(device, orientation, heightType="onlyKeyboard"));
 
   local horizontalSymbolsCollectionStyle = 
     local collectionStyle = {

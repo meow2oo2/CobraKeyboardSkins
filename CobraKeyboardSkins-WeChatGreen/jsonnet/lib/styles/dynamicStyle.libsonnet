@@ -199,7 +199,20 @@ local  delimiterButtonDynamicStyle = function(app, device, orientation, theme)
       buttonStyle.alphabeticButtonForegroundStyle(app, device, orientation, theme, params={text: "'词"})
   }; 
 
-
+// 分体split开关
+local splitStateDynamicConfig(app) = 
+  if app == "cskin" then conditionStyle.splitStateForegroundStyle
+  else error "hskin is not toggleSplitState";
+local splitStateDynamicStyle(app, device, orientation, theme) = {
+  ["splitOffStyle"]: 
+    buttonStyle.newSystemButtonForegroundStyle(app, device, orientation, theme, 
+      params= {label: {systemImageName: "rectangle.portrait.arrowtriangle.2.outward"}}
+    ),
+  ["splitOnStyle"]: 
+    buttonStyle.newSystemButtonForegroundStyle(app, device, orientation, theme, 
+      params= {label: {systemImageName: "rectangle.portrait.arrowtriangle.2.inward"}}
+    )
+};
 
 {
   enterButtonDynamicConfig: enterButtonDynamicConfig,
@@ -225,5 +238,8 @@ local  delimiterButtonDynamicStyle = function(app, device, orientation, theme)
 
   delimiterButtonDynamicConfig: delimiterButtonDynamicConfig,
   delimiterButtonDynamicStyle: delimiterButtonDynamicStyle,
+
+  splitStateDynamicConfig: splitStateDynamicConfig,
+  splitStateDynamicStyle: splitStateDynamicStyle,
 
 }

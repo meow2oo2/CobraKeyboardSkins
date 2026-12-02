@@ -18,6 +18,7 @@ local actions = import "functionList.libsonnet";
         keys["脚本"],
         keys["表情"],
         keys["符号"],
+        keys["符号栏"],
         keys["预测"],
         keys["右手模式"],
         keys["左手模式"],

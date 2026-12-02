@@ -23,7 +23,7 @@ local sumHeights =
         arr,
         0
       );
-      std.toString(sum) + "vh";
+      std.format("%.2f", sum) + "vh"; // std.toString(sum) + "vh";
   function(arr)
     if std.length(arr) == 0 then 0
     else if std.type(arr[0]) == "string" then sumVh(arr) 
@@ -42,6 +42,9 @@ local getHeight = function(data) {
   notPreedit: {
     toolbarHeight: sumHeights([data.preedit, data.toolbar]),
     keyboardHeight: data.keyboard,
+  },
+  onlyKeyboard: {
+    keyboardHeight: sumHeights([data.toolbar, data.keyboard]),
   },
 };
 

@@ -17,7 +17,7 @@
   // 工具栏风格，可选：case1：滑动列表+不满铺、case2：滑动列表+满铺、case3：普通按键样式+带动画
   toolbarCase: "case1", 
 
-  // 纵向候选面板风格，可选：simple：简约，只有收起按钮，classic：经典，底部四个按钮
+  // 纵向候选面板风格，可选：simple：简约，只有收起按钮，classic：经典，底部四个按钮, default: 内置, 候选字筛选面板
   verticalCandidateType: "simple" ,
 
   // 数字/符号键盘模式，可选：auto：默认、classic：经典一二级分类、grid26：平铺网格26键

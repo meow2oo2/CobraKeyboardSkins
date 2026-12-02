@@ -52,7 +52,11 @@ function(device, orientation, theme, verticalCandidateType="simple")
       },
     candidateStateButton: {
       size: Imports.getSize("candidateStateButtonSize", device, orientation).size,
-      action: { shortcut: '#candidatesBarStateToggle' },
+      action: { 
+        shortcut: 
+          if verticalCandidateType == "default" then '#candidateFilterPanelToggle'
+          else '#candidatesBarStateToggle'
+      },
       animation: Imports.animation.getAnimKeys("scaleAnimation"),
       backgroundStyle: "candidateStateButtonBackgroundStyle",
       foregroundStyle: [
@@ -246,8 +250,17 @@ function(device, orientation, theme, verticalCandidateType="simple")
       utils.newAutoStyle(buttonStyle.predictCloseButtonForegroundStyle(theme)),
   };
 
-horizontalCandidateStyle
-+ verticalCandidateStyle
-+ verticalCandidateSubclassStyle
-+ candidateContextMenuStyle
-+ predictCloseButtonStyle
+local commonStyles =
+  horizontalCandidateStyle
+  + candidateContextMenuStyle
+  + predictCloseButtonStyle;
+
+if verticalCandidateType == "default" then commonStyles
+else
+  horizontalCandidateStyle
+  + verticalCandidateStyle
+  + verticalCandidateSubclassStyle
+  + candidateContextMenuStyle
+  + predictCloseButtonStyle
+
+  

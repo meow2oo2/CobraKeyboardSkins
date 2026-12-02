@@ -99,6 +99,22 @@ local predictionToggleForegroundStyle(styleName=[]) = {
   ]
 };
 
+// 分体split开关
+local splitStateForegroundStyle = {
+  foregroundStyle: [
+    {
+      styleName: "splitOnStyle",
+      conditionKey: '$keyboardSplitState',
+      conditionValue: true,
+    },
+    {
+      styleName: "splitOffStyle",
+      conditionKey: '$keyboardSplitState',
+      conditionValue: false,
+    },
+  ]
+};
+
 
 
 {
@@ -108,6 +124,7 @@ symbolicLockStateForegroundStyle: symbolicLockStateForegroundStyle,
 c2eToggleForegroundStyle: c2eToggleForegroundStyle,
 s2tToggleForegroundStyle: s2tToggleForegroundStyle,
 predictionToggleForegroundStyle: predictionToggleForegroundStyle,
+splitStateForegroundStyle: splitStateForegroundStyle,
 
 }
 

@@ -18,6 +18,14 @@ local keyboard = Imports.keyboard.createButtons(app, device, orientation, theme)
 local hintStyleFirstRowSize = {hintStyle: Imports.getSize("hintStyleFirstRowSize", device, orientation)};
 local hintSymbolsFirstRowSize = {hintSymbols: Imports.getSize("hintSymbolsFirstRowSize", device, orientation)};
 
+local alphaFontStyle(name) = {
+  [name + "ForegroundStyle"]: { fontSize: 22.5 } + (if app == "hskin" then {center: {y: 0.52}} else {}),
+};
+
+local swipeDownHintStyle(name) = {
+  [name + "SwipeDownHintForegroundStyle"]: { fontSize: 16 },
+};
+
 Imports.getHeight(device, orientation)
 +( if isLandscapeSplitScreenLayout 
   then Imports.getLayout(device, orientation, "split_26key") else Imports.getLayout(device, orientation))
@@ -28,21 +36,23 @@ Imports.getHeight(device, orientation)
 + Imports.buttonStyle.rimeSchema("alphabetic")
 
 
+
 // 1
 + keyboard.newAlphabeticButton(
   buttonName.qButton,
   params.qButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("qButton"),
   needSwipeStyle=false,
   isUppercase=false
-
 )
 + keyboard.newAlphabeticButton(
   buttonName.wButton,
   params.wButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("wButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -50,7 +60,8 @@ Imports.getHeight(device, orientation)
   buttonName.eButton,
   params.eButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("eButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -58,7 +69,8 @@ Imports.getHeight(device, orientation)
   buttonName.rButton,
   params.rButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("rButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -67,7 +79,8 @@ Imports.getHeight(device, orientation)
   params.tButton
   + Imports.getSize("tButton", device, orientation)
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("tButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -76,14 +89,16 @@ Imports.getHeight(device, orientation)
   params.yButton
   + Imports.getSize("yButton", device, orientation)
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("yButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.uButton,
   params.uButton
-  + hintStyleFirstRowSize,
+  + hintStyleFirstRowSize
+  + alphaFontStyle("uButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -91,7 +106,8 @@ Imports.getHeight(device, orientation)
   buttonName.iButton,
   params.iButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("iButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -99,7 +115,8 @@ Imports.getHeight(device, orientation)
   buttonName.oButton,
   params.oButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("oButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -107,7 +124,8 @@ Imports.getHeight(device, orientation)
   buttonName.pButton,
   params.pButton
   + hintStyleFirstRowSize
-  + hintSymbolsFirstRowSize,
+  + hintSymbolsFirstRowSize
+  + alphaFontStyle("pButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -115,63 +133,68 @@ Imports.getHeight(device, orientation)
 // 2
 + keyboard.newAlphabeticButton(
   buttonName.aButton,
-  params.aButton 
+  params.aButton
   + Imports.getSize("aButton", device, orientation)
-  + {
-    aButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("aButton")
+  + alphaFontStyle("aButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.sButton,
   params.sButton
-  + {
-    sButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("sButton")
+  + alphaFontStyle("sButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.dButton,
-  params.dButton,
+  params.dButton
+  + alphaFontStyle("dButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.fButton,
-  params.fButton,
+  params.fButton
+  + alphaFontStyle("fButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.gButton,
-  params.gButton,
+  params.gButton
+  + alphaFontStyle("gButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.hButton,
-  params.hButton,
+  params.hButton
+  + alphaFontStyle("hButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.jButton,
-  params.jButton,
+  params.jButton
+  + alphaFontStyle("jButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.kButton,
-  params.kButton,
+  params.kButton
+  + alphaFontStyle("kButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.lButton,
   params.lButton
-  +  Imports.getSize("lButton", device, orientation),
+  + Imports.getSize("lButton", device, orientation)
+  + alphaFontStyle("lButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
@@ -180,60 +203,55 @@ Imports.getHeight(device, orientation)
 + keyboard.newAlphabeticButton(
   buttonName.zButton,
   params.zButton
-  + {
-    zButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("zButton")
+  + alphaFontStyle("zButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.xButton,
   params.xButton
-  + {
-    xButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("xButton")
+  + alphaFontStyle("xButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.cButton,
   params.cButton
-  + {
-    cButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("cButton")
+  + alphaFontStyle("cButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.vButton,
   params.vButton
-  + {
-    vButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("vButton")
+  + alphaFontStyle("vButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.bButton,
-  params.bButton,
+  params.bButton
+  + alphaFontStyle("bButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.nButton,
   params.nButton
-  + {
-    nButtonSwipeDownHintForegroundStyle: { fontSize: 16 }, 
-  },
+  + swipeDownHintStyle("nButton")
+  + alphaFontStyle("nButton"),
   needSwipeStyle=false,
   isUppercase=false
 )
 + keyboard.newAlphabeticButton(
   buttonName.mButton,
   params.mButton
-  + {
-    mButtonSwipeDownHintForegroundStyle: { fontSize: 16 },
-  },
+  + swipeDownHintStyle("mButton")
+  + alphaFontStyle("mButton"),
   needSwipeStyle=false,
   isUppercase=false
 )

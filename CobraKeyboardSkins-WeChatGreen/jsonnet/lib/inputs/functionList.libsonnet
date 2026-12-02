@@ -25,6 +25,19 @@ local getInput(c, h) = if app=="hskin" then h else c;
       icon: {systemImageName: "link" } ,
       label: { text: "app跳转" }
     },
+  ["符号栏"]:
+    { 
+      action: { shortcutCommand: "#toggleSymbolBar" }, 
+      icon: { systemImageName: "list.bullet.below.rectangle" } ,
+      label: { text: "符号栏" }
+    },
+  ["split"]:
+    { 
+      action: { shortcutCommand: "#toggleSplitState" }, 
+      dynamicConfig: "splitStateDynamicConfig",
+      dynamicStyle: "splitStateDynamicStyle",
+      label: { text: "split" }
+    },
   ["常用语"]:
     { 
       action: { shortcutCommand: "#showPhraseView" }, 
