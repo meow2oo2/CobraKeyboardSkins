@@ -19,7 +19,7 @@ local hintStyleFirstRowSize = {hintStyle: Imports.getSize("hintStyleFirstRowSize
 local hintSymbolsFirstRowSize = {hintSymbols: Imports.getSize("hintSymbolsFirstRowSize", device, orientation)};
 
 local alphaFontStyle(name) = {
-  [name + "ForegroundStyle"]: { fontSize: 22.5 } + (if app == "hskin" then {center: {y: 0.52}} else {}),
+  [name + "ForegroundStyle"]: { fontSize: 22.5 } + (if app == "hskin" then {center: {y: 0.8}} else {}),
 };
 
 local swipeDownHintStyle(name) = {
